@@ -2264,6 +2264,35 @@
         ]
     },
     {
+        "name": "chocolatey",
+        "altnames": [
+            "choco"
+        ],
+        "tags": [
+            "package",
+            "manager",
+            "windows"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#80b5e3",
+        "aliases": []
+    },
+    {
         "name": "chrome",
         "altnames": [
             "googlechrome"
