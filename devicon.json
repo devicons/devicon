@@ -11547,6 +11547,42 @@
         "aliases": []
     },
     {
+        "name": "pestphp",
+        "altnames": [
+            "pest"
+        ],
+        "tags": [
+            "php",
+            "framework",
+            "testing"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#f43f5e",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "pfsense",
         "altnames": [
             "pfSense"
