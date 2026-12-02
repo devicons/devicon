@@ -6186,6 +6186,29 @@
         "aliases": []
     },
     {
+        "name": "goravel",
+        "altnames": [],
+        "tags": [
+            "framework",
+            "go",
+            "web",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#009fe8",
+        "aliases": []
+    },
+    {
         "name": "gradle",
         "altnames": [
             "apachegradle",
