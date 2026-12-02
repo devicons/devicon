@@ -8612,6 +8612,26 @@
         ]
     },
     {
+        "name": "lean4",
+        "altnames": [],
+        "tags": [
+            "language",
+            "functional",
+            "math"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#386EE0",
+        "aliases": []
+    },
+    {
         "name": "leetcode",
         "altnames": [],
         "tags": [
