@@ -6116,6 +6116,33 @@
         ]
     },
     {
+        "name": "googleanalytics",
+        "altnames": [
+            "ga",
+            "ga4"
+        ],
+        "tags": [
+            "google",
+            "analytics",
+            "telemetry",
+            "monitoring",
+            "web"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#e37400",
+        "aliases": []
+    },
+    {
         "name": "googleappscript",
         "altnames": [
             "Apps Script"
