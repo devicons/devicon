@@ -8811,6 +8811,41 @@
         ]
     },
     {
+        "name": "livekit",
+        "altnames": [
+            "livekit.io"
+        ],
+        "tags": [
+            "framework",
+            "sdk",
+            "audio",
+            "video",
+            "ai",
+            "networking",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "original-wordmark",
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#002cf2",
+        "aliases": [
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "livewire",
         "altnames": [
             "laravel-livewire"
