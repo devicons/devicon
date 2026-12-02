@@ -13738,6 +13738,34 @@
         ]
     },
     {
+        "name": "responsivedesign",
+        "altnames": [
+            "responsive",
+            "responsive design"
+        ],
+        "tags": [
+            "css",
+            "design",
+            "frontend",
+            "mobile",
+            "ui",
+            "web"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#868e96",
+        "aliases": []
+    },
+    {
         "name": "rexx",
         "altnames": [],
         "tags": [
