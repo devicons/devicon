@@ -6197,12 +6197,17 @@
         "versions": {
             "svg": [
                 "original",
+                "original-wordmark",
                 "plain",
-                "line"
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
             ],
             "font": [
                 "plain",
-                "line"
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
             ]
         },
         "color": "#009fe8",
