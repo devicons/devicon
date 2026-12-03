@@ -8613,7 +8613,10 @@
     },
     {
         "name": "lean4",
-        "altnames": [],
+        "altnames": [
+            "lean",
+            "lean-lang"
+        ],
         "tags": [
             "language",
             "functional",
