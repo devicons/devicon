@@ -8793,6 +8793,29 @@
         ]
     },
     {
+        "name": "lean4",
+        "altnames": [
+            "lean",
+            "lean-lang"
+        ],
+        "tags": [
+            "language",
+            "functional",
+            "math"
+        ],
+        "versions": {
+            "svg": [
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain-wordmark"
+            ]
+        },
+        "color": "#070000",
+        "aliases": []
+    },
+    {
         "name": "leetcode",
         "altnames": [],
         "tags": [
