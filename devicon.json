@@ -12977,6 +12977,30 @@
         "aliases": []
     },
     {
+        "name": "pygame",
+        "altnames": [],
+        "tags": [
+            "python",
+            "game",
+            "gamedev",
+            "library"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#08df1c",
+        "aliases": []
+    },
+    {
         "name": "pypi",
         "altnames": [
             "Python Package Index"
