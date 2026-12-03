@@ -1370,6 +1370,36 @@
         "aliases": []
     },
     {
+        "name": "backstage",
+        "altnames": [
+            "backstage.io"
+        ],
+        "tags": [
+            "platform",
+            "framework",
+            "devops",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#7df3e1",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "ballerina",
         "altnames": [
             "bal"
