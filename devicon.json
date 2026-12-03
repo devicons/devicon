@@ -6507,6 +6507,33 @@
         "aliases": []
     },
     {
+        "name": "gstreamer",
+        "altnames": [
+            "gst"
+        ],
+        "tags": [
+            "multimedia",
+            "streaming",
+            "audio",
+            "video",
+            "framework"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#ff3131",
+        "aliases": []
+    },
+    {
         "name": "gulp",
         "altnames": [
             "gulpjs"
