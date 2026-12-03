@@ -7447,6 +7447,38 @@
         "aliases": []
     },
     {
+        "name": "itchio",
+        "altnames": [
+            "itch.io"
+        ],
+        "tags": [
+            "game",
+            "game-development",
+            "marketplace"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#fa5c5c",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "jaegertracing",
         "altnames": [
             "jaeger"
