@@ -18684,6 +18684,39 @@
         ]
     },
     {
+        "name": "zeromq",
+        "altnames": [
+            "zmq"
+        ],
+        "tags": [
+            "messaging",
+            "networking",
+            "protocol",
+            "library"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#ff0000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "zig",
         "altnames": [
             "ziglang"
