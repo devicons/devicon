@@ -5160,6 +5160,39 @@
         "aliases": []
     },
     {
+        "name": "fivetran",
+        "altnames": [],
+        "tags": [
+            "data",
+            "etl",
+            "elt",
+            "pipeline",
+            "orchestration",
+            "cloud"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#306BEA",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "flask",
         "altnames": [],
         "tags": [
