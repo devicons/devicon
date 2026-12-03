@@ -3362,6 +3362,35 @@
         "aliases": []
     },
     {
+        "name": "dapr",
+        "altnames": [],
+        "tags": [
+            "microservices",
+            "runtime",
+            "cloud-native",
+            "cncf",
+            "distributed"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#0d2192",
+        "aliases": []
+    },
+    {
         "name": "dart",
         "altnames": [
             "googledart"
@@ -6116,6 +6145,33 @@
         ]
     },
     {
+        "name": "googleanalytics",
+        "altnames": [
+            "ga",
+            "ga4"
+        ],
+        "tags": [
+            "google",
+            "analytics",
+            "telemetry",
+            "monitoring",
+            "web"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#e37400",
+        "aliases": []
+    },
+    {
         "name": "googleappscript",
         "altnames": [
             "Apps Script"
@@ -6183,6 +6239,34 @@
             ]
         },
         "color": "#ffb300",
+        "aliases": []
+    },
+    {
+        "name": "goravel",
+        "altnames": [],
+        "tags": [
+            "framework",
+            "go",
+            "web",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#009fe8",
         "aliases": []
     },
     {
@@ -18580,6 +18664,39 @@
             ]
         },
         "color": "#68b604",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
+        "name": "zeromq",
+        "altnames": [
+            "zmq"
+        ],
+        "tags": [
+            "messaging",
+            "networking",
+            "protocol",
+            "library"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#ff0000",
         "aliases": [
             {
                 "base": "original",
