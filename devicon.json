@@ -7348,14 +7348,21 @@
         "versions": {
             "svg": [
                 "original",
-                "plain"
+                "original-wordmark",
+                "plain-wordmark"
             ],
             "font": [
-                "plain"
+                "original",
+                "plain-wordmark"
             ]
         },
         "color": "#fa5c5c",
-        "aliases": []
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "jaegertracing",
