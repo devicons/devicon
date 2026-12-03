@@ -1526,6 +1526,44 @@
         "aliases": []
     },
     {
+        "name": "betterstack",
+        "altnames": [
+            "better stack"
+        ],
+        "tags": [
+            "observability",
+            "monitoring",
+            "logging",
+            "uptime",
+            "incident-management"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "bevyengine",
         "altnames": [
             "bevy engine",
@@ -3359,6 +3397,35 @@
             ]
         },
         "color": "#f7974e",
+        "aliases": []
+    },
+    {
+        "name": "dapr",
+        "altnames": [],
+        "tags": [
+            "microservices",
+            "runtime",
+            "cloud-native",
+            "cncf",
+            "distributed"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#0d2192",
         "aliases": []
     },
     {
@@ -6116,6 +6183,33 @@
         ]
     },
     {
+        "name": "googleanalytics",
+        "altnames": [
+            "ga",
+            "ga4"
+        ],
+        "tags": [
+            "google",
+            "analytics",
+            "telemetry",
+            "monitoring",
+            "web"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#e37400",
+        "aliases": []
+    },
+    {
         "name": "googleappscript",
         "altnames": [
             "Apps Script"
@@ -6183,6 +6277,34 @@
             ]
         },
         "color": "#ffb300",
+        "aliases": []
+    },
+    {
+        "name": "goravel",
+        "altnames": [],
+        "tags": [
+            "framework",
+            "go",
+            "web",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#009fe8",
         "aliases": []
     },
     {
@@ -6420,6 +6542,33 @@
             ]
         },
         "color": "#fcaa1a",
+        "aliases": []
+    },
+    {
+        "name": "gstreamer",
+        "altnames": [
+            "gst"
+        ],
+        "tags": [
+            "multimedia",
+            "streaming",
+            "audio",
+            "video",
+            "framework"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#ff3131",
         "aliases": []
     },
     {
@@ -7334,6 +7483,38 @@
         },
         "color": "#516baa",
         "aliases": []
+    },
+    {
+        "name": "itchio",
+        "altnames": [
+            "itch.io"
+        ],
+        "tags": [
+            "game",
+            "game-development",
+            "marketplace"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#fa5c5c",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "jaegertracing",
@@ -14810,6 +14991,46 @@
         "aliases": []
     },
     {
+        "name": "spacy",
+        "altnames": [],
+        "tags": [
+            "nlp",
+            "python",
+            "machine-learning",
+            "library",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "line"
+            ],
+            "font": [
+                "original",
+                "line"
+            ]
+        },
+        "color": "#09a3d5",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "original-wordmark"
+            },
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original",
+                "alias": "plain-wordmark"
+            },
+            {
+                "base": "line",
+                "alias": "line-wordmark"
+            }
+        ]
+    },
+    {
         "name": "spicedb",
         "altnames": [],
         "tags": [
@@ -18571,6 +18792,39 @@
             ]
         },
         "color": "#68b604",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
+        "name": "zeromq",
+        "altnames": [
+            "zmq"
+        ],
+        "tags": [
+            "messaging",
+            "networking",
+            "protocol",
+            "library"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#ff0000",
         "aliases": [
             {
                 "base": "original",
