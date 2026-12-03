@@ -7348,12 +7348,11 @@
         "versions": {
             "svg": [
                 "original",
-                "original-wordmark",
-                "plain-wordmark"
+                "original-wordmark"
             ],
             "font": [
                 "original",
-                "plain-wordmark"
+                "original-wordmark"
             ]
         },
         "color": "#fa5c5c",
@@ -7361,6 +7360,10 @@
             {
                 "base": "original",
                 "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
             }
         ]
     },
