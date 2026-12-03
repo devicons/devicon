@@ -1526,6 +1526,44 @@
         "aliases": []
     },
     {
+        "name": "betterstack",
+        "altnames": [
+            "better stack"
+        ],
+        "tags": [
+            "observability",
+            "monitoring",
+            "logging",
+            "uptime",
+            "incident-management"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "bevyengine",
         "altnames": [
             "bevy engine",
