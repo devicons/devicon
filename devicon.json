@@ -12375,6 +12375,28 @@
         "aliases": []
     },
     {
+        "name": "pony",
+        "altnames": [
+            "PonyLang",
+            "ponylang"
+        ],
+        "tags": [
+            "programming",
+            "language"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#2b1100",
+        "aliases": []
+    },
+    {
         "name": "portainer",
         "altnames": [],
         "tags": [
