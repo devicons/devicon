@@ -8612,6 +8612,30 @@
         ]
     },
     {
+        "name": "lean4",
+        "altnames": [
+            "Lean",
+            "Lean 4"
+        ],
+        "tags": [
+            "programming",
+            "language",
+            "logic",
+            "proof-assistant",
+            "theorem-prover"
+        ],
+        "versions": {
+            "svg": [
+                "original-wordmark"
+            ],
+            "font": [
+                "original-wordmark"
+            ]
+        },
+        "color": "#070000",
+        "aliases": []
+    },
+    {
         "name": "leetcode",
         "altnames": [],
         "tags": [
