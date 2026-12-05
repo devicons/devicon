@@ -6080,6 +6080,10 @@
         "color": "#00a5f3",
         "aliases": [
             {
+                "base": "original",
+                "alias": "original-wordmark"
+            },
+            {
                 "base": "plain",
                 "alias": "plain-wordmark"
             },
