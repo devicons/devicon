@@ -8494,6 +8494,31 @@
         "aliases": []
     },
     {
+        "name": "kdenlive",
+        "altnames": [],
+        "tags": [
+            "video",
+            "multimedia",
+            "editor",
+            "open-source",
+            "cross-platform"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#527eb2",
+        "aliases": []
+    },
+    {
         "name": "keras",
         "altnames": [],
         "tags": [
