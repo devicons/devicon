@@ -5165,7 +5165,7 @@
                 "plain-wordmark"
             ]
         },
-        "color": "#DD732A",
+        "color": "#ff7139",
         "aliases": []
     },
     {
@@ -5188,6 +5188,39 @@
         },
         "color": "#4CA9F9",
         "aliases": []
+    },
+    {
+        "name": "fivetran",
+        "altnames": [],
+        "tags": [
+            "data",
+            "etl",
+            "elt",
+            "pipeline",
+            "orchestration",
+            "cloud"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#306BEA",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "flask",
@@ -6051,6 +6084,44 @@
         },
         "color": "#000000",
         "aliases": []
+    },
+    {
+        "name": "glpi",
+        "altnames": [
+            "glpi-project"
+        ],
+        "tags": [
+            "management",
+            "infrastructure",
+            "monitoring",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#00a5f3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "original-wordmark"
+            },
+            {
+                "base": "plain",
+                "alias": "plain-wordmark"
+            },
+            {
+                "base": "line",
+                "alias": "line-wordmark"
+            }
+        ]
     },
     {
         "name": "gnome",
@@ -8453,6 +8524,31 @@
         "aliases": []
     },
     {
+        "name": "kdenlive",
+        "altnames": [],
+        "tags": [
+            "video",
+            "multimedia",
+            "editor",
+            "open-source",
+            "cross-platform"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#527eb2",
+        "aliases": []
+    },
+    {
         "name": "keras",
         "altnames": [],
         "tags": [
@@ -9769,6 +9865,41 @@
         },
         "color": "#df5052",
         "aliases": []
+    },
+    {
+        "name": "micronaut",
+        "altnames": [
+            "micronaut framework"
+        ],
+        "tags": [
+            "java",
+            "jvm",
+            "kotlin",
+            "groovy",
+            "framework",
+            "microservices"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "microsoftgraph",
@@ -12337,6 +12468,28 @@
         "aliases": []
     },
     {
+        "name": "pony",
+        "altnames": [
+            "PonyLang",
+            "ponylang"
+        ],
+        "tags": [
+            "programming",
+            "language"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#2b1100",
+        "aliases": []
+    },
+    {
         "name": "portainer",
         "altnames": [],
         "tags": [
@@ -12971,6 +13124,30 @@
             ]
         },
         "color": "#000000",
+        "aliases": []
+    },
+    {
+        "name": "pygame",
+        "altnames": [],
+        "tags": [
+            "python",
+            "game",
+            "gamedev",
+            "library"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#08df1c",
         "aliases": []
     },
     {
