@@ -3844,6 +3844,36 @@
         "aliases": []
     },
     {
+        "name": "developmentcontainers",
+        "altnames": [
+            "Development Containers",
+            "Dev Containers",
+            "devcontainer"
+        ],
+        "tags": [
+            "container",
+            "docker",
+            "development",
+            "specification",
+            "devops"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#0097fb",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "devicon",
         "altnames": [],
         "tags": [
