@@ -11066,6 +11066,30 @@
         ]
     },
     {
+        "name": "nomi",
+        "altnames": [
+            "withnomi"
+        ],
+        "tags": [
+            "ai",
+            "agent",
+            "workbench",
+            "cli",
+            "desktop"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#FB9466",
+        "aliases": []
+    },
+    {
         "name": "norg",
         "altnames": [
             "neorg"
