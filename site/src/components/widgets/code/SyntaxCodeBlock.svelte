@@ -123,6 +123,6 @@ async function handleCopy() {
 
   <!-- Code area -->
   <div class="code-snippet max-h-72 overflow-x-auto overflow-y-auto p-3 text-left no-scrollbar">
-    <pre class="font-mono text-xs leading-relaxed text-slate-200 select-all cursor-default text-left"><code>{@html highlightedHtml}</code></pre>
+    <pre class="font-mono text-xs leading-relaxed text-slate-200 select-text cursor-text text-left"><code>{@html highlightedHtml}</code></pre>
   </div>
 </div>
