@@ -322,16 +322,12 @@ npm run build-css
 #### 5. Start the web server
 
 ```bash
-npm run dev   # runs on port 8000
+npm run site:dev
+# or
+npm run dev
 ```
 
-Or choose your own port:
-
-```bash
-python -m http.server <port>
-```
-
-Done! 🎉 Your build is now available at `http://localhost:8000` (or your chosen port).
+Done! 🎉 Your build of the Devicon website is now available at `http://localhost:5173`.
 
 ## Acknowledgements
 
