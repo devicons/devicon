@@ -14899,6 +14899,24 @@
         "aliases": []
     },
     {
+        "name": "squid",
+        "altnames": [],
+        "tags": [
+            "network",
+            "proxy"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#6699cc",
+        "aliases": []
+    },
+    {
         "name": "ssh",
         "altnames": [
             "secureshell"
