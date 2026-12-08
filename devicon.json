@@ -11644,14 +11644,15 @@
                 "plain-wordmark"
             ],
             "font": [
-                "original-wordmark"
+                "original",
+                "plain-wordmark"
             ]
         },
         "color": "#EE0000",
         "aliases": [
             {
-                "base": "original-wordmark",
-                "alias": "plain-wordmark"
+                "base": "original",
+                "alias": "plain"
             }
         ]
     },
