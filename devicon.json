@@ -15212,6 +15212,37 @@
         ]
     },
     {
+        "name": "sonarqubecloud",
+        "altnames": [
+            "SonarQube Cloud",
+            "sonarcloud"
+        ],
+        "tags": [
+            "tool",
+            "security",
+            "cloud",
+            "code-quality"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#126ed3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "sourceengine",
         "altnames": [
             "source engine"
