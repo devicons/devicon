@@ -5450,6 +5450,38 @@
         "aliases": []
     },
     {
+        "name": "freebsd",
+        "altnames": [],
+        "tags": [
+            "os",
+            "unix",
+            "server",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#ab2b28",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "fsharp",
         "altnames": [
             "f#"
