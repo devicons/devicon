@@ -9988,6 +9988,26 @@
         "aliases": []
     },
     {
+        "name": "mikrotik",
+        "altnames": [],
+        "tags": [
+            "networking",
+            "router",
+            "hardware"
+        ],
+        "versions": {
+            "svg": [
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain-wordmark"
+            ]
+        },
+        "color": "#676867",
+        "aliases": []
+    },
+    {
         "name": "minitab",
         "altnames": [],
         "tags": [
