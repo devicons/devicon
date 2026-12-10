@@ -15664,6 +15664,27 @@
         ]
     },
     {
+        "name": "stabilityai",
+        "altnames": [
+            "Stability AI"
+        ],
+        "tags": [
+            "artificial-intelligence",
+            "generative-ai",
+            "machine-learning"
+        ],
+        "versions": {
+            "svg": [
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#000000",
+        "aliases": []
+    },
+    {
         "name": "stackblitz",
         "altnames": [],
         "tags": [
