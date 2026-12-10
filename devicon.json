@@ -7902,6 +7902,36 @@
         "aliases": []
     },
     {
+        "name": "jellyfin",
+        "altnames": [
+            "Jellyfin"
+        ],
+        "tags": [
+            "multimedia",
+            "streaming",
+            "server",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#5580d0",
+        "aliases": []
+    },
+    {
         "name": "jenkins",
         "altnames": [
             "hudson"
