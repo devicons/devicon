@@ -12308,6 +12308,36 @@
         "aliases": []
     },
     {
+        "name": "plausible",
+        "altnames": [
+            "Plausible Analytics"
+        ],
+        "tags": [
+            "analytics",
+            "metrics",
+            "open-source",
+            "web"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#6e6ae8",
+        "aliases": []
+    },
+    {
         "name": "playwright",
         "altnames": [],
         "tags": [
