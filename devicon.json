@@ -15830,6 +15830,35 @@
         ]
     },
     {
+        "name": "statamic",
+        "altnames": [
+            "Statamic"
+        ],
+        "tags": [
+            "cms",
+            "php",
+            "laravel"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#d4ff4c",
+        "aliases": []
+    },
+    {
         "name": "statuspage",
         "altnames": [
             "atlassian statuspage"
