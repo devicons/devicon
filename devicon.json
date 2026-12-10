@@ -3335,6 +3335,37 @@
         "aliases": []
     },
     {
+        "name": "cubase",
+        "altnames": [
+            "Steinberg Cubase"
+        ],
+        "tags": [
+            "audio",
+            "daw",
+            "music",
+            "production",
+            "midi"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#C90526",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "cucumber",
         "altnames": [
             "cucumberjs"
