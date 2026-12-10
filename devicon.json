@@ -18899,6 +18899,35 @@
         "aliases": []
     },
     {
+        "name": "xarray",
+        "altnames": [
+            "Xarray"
+        ],
+        "tags": [
+            "library",
+            "python",
+            "data-science"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#16afb5",
+        "aliases": []
+    },
+    {
         "name": "xcode",
         "altnames": [],
         "tags": [
