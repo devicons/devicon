@@ -5470,6 +5470,38 @@
         "aliases": []
     },
     {
+        "name": "freebsd",
+        "altnames": [],
+        "tags": [
+            "os",
+            "unix",
+            "server",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#ab2b28",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "fsharp",
         "altnames": [
             "f#"
@@ -15200,6 +15232,101 @@
         ]
     },
     {
+        "name": "sonarqubecloud",
+        "altnames": [
+            "SonarQube Cloud",
+            "sonarcloud"
+        ],
+        "tags": [
+            "tool",
+            "security",
+            "cloud",
+            "code-quality"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#126ed3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "sonarqubecommunitybuild",
+        "altnames": [
+            "SonarQube Community Build",
+            "SonarQube Community Edition",
+            "sonarqubecommunity"
+        ],
+        "tags": [
+            "tool",
+            "security",
+            "code-quality",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#126ed3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "sonarqubeforide",
+        "altnames": [
+            "SonarQube for IDE",
+            "sonarlint"
+        ],
+        "tags": [
+            "tool",
+            "security",
+            "ide",
+            "linter",
+            "code-quality"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#126ed3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "sourceengine",
         "altnames": [
             "source engine"
@@ -18789,6 +18916,35 @@
             ]
         },
         "color": "#fb7a24",
+        "aliases": []
+    },
+    {
+        "name": "xarray",
+        "altnames": [
+            "Xarray"
+        ],
+        "tags": [
+            "library",
+            "python",
+            "data-science"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#16afb5",
         "aliases": []
     },
     {
