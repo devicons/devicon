@@ -15243,6 +15243,38 @@
         ]
     },
     {
+        "name": "sonarqubeforide",
+        "altnames": [
+            "SonarQube for IDE",
+            "sonarlint"
+        ],
+        "tags": [
+            "tool",
+            "security",
+            "ide",
+            "linter",
+            "code-quality"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#126ed3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "sourceengine",
         "altnames": [
             "source engine"
