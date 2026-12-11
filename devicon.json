@@ -10049,6 +10049,38 @@
         "aliases": []
     },
     {
+        "name": "mikrotik",
+        "altnames": [],
+        "tags": [
+            "networking",
+            "router",
+            "hardware"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#0e0e10",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "minitab",
         "altnames": [],
         "tags": [
