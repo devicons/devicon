@@ -3335,6 +3335,37 @@
         "aliases": []
     },
     {
+        "name": "cubase",
+        "altnames": [
+            "Steinberg Cubase"
+        ],
+        "tags": [
+            "audio",
+            "daw",
+            "music",
+            "production",
+            "midi"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#C90526",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "cucumber",
         "altnames": [
             "cucumberjs"
@@ -7871,6 +7902,36 @@
         "aliases": []
     },
     {
+        "name": "jellyfin",
+        "altnames": [
+            "Jellyfin"
+        ],
+        "tags": [
+            "multimedia",
+            "streaming",
+            "server",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#5580d0",
+        "aliases": []
+    },
+    {
         "name": "jenkins",
         "altnames": [
             "hudson"
@@ -10010,7 +10071,16 @@
             ]
         },
         "color": "#0e0e10",
-        "aliases": []
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "minitab",
@@ -11866,6 +11936,36 @@
         ]
     },
     {
+        "name": "oraclecloudintegrator",
+        "altnames": [
+            "oic",
+            "oracleintegrationcloud",
+            "oracleintegration"
+        ],
+        "tags": [
+            "oracle",
+            "cloud",
+            "integration",
+            "api",
+            "enterprise"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#2D5967",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "ory",
         "altnames": [],
         "tags": [
@@ -12330,6 +12430,36 @@
             ]
         },
         "color": "#e72264",
+        "aliases": []
+    },
+    {
+        "name": "plausible",
+        "altnames": [
+            "Plausible Analytics"
+        ],
+        "tags": [
+            "analytics",
+            "metrics",
+            "open-source",
+            "web"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#6e6ae8",
         "aliases": []
     },
     {
@@ -15268,6 +15398,70 @@
         ]
     },
     {
+        "name": "sonarqubecommunitybuild",
+        "altnames": [
+            "SonarQube Community Build",
+            "SonarQube Community Edition",
+            "sonarqubecommunity"
+        ],
+        "tags": [
+            "tool",
+            "security",
+            "code-quality",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#126ed3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "sonarqubeforide",
+        "altnames": [
+            "SonarQube for IDE",
+            "sonarlint"
+        ],
+        "tags": [
+            "tool",
+            "security",
+            "ide",
+            "linter",
+            "code-quality"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#126ed3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "sourceengine",
         "altnames": [
             "source engine"
@@ -15759,6 +15953,35 @@
                 "alias": "plain-wordmark"
             }
         ]
+    },
+    {
+        "name": "statamic",
+        "altnames": [
+            "Statamic"
+        ],
+        "tags": [
+            "cms",
+            "php",
+            "laravel"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#d4ff4c",
+        "aliases": []
     },
     {
         "name": "statuspage",
@@ -18857,6 +19080,35 @@
             ]
         },
         "color": "#fb7a24",
+        "aliases": []
+    },
+    {
+        "name": "xarray",
+        "altnames": [
+            "Xarray"
+        ],
+        "tags": [
+            "library",
+            "python",
+            "data-science"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#16afb5",
         "aliases": []
     },
     {
