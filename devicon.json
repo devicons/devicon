@@ -584,7 +584,7 @@
                 "original",
                 "plain"
             ],
-            "font": [
+            "font":[
                 "plain"
             ]
         },
@@ -2450,9 +2450,9 @@
         "aliases": []
     },
     {
-        "name": "claudecode",
+        "name":"claudecode",
         "altnames": [],
-        "tags": [
+        "tags":[
             "ai",
             "coding",
             "assistant"
@@ -3333,37 +3333,6 @@
         },
         "color": "#3d8fc6",
         "aliases": []
-    },
-    {
-        "name": "cubase",
-        "altnames": [
-            "Steinberg Cubase"
-        ],
-        "tags": [
-            "audio",
-            "daw",
-            "music",
-            "production",
-            "midi"
-        ],
-        "versions": {
-            "svg": [
-                "original",
-                "original-wordmark",
-                "plain-wordmark"
-            ],
-            "font": [
-                "original",
-                "plain-wordmark"
-            ]
-        },
-        "color": "#C90526",
-        "aliases": [
-            {
-                "base": "original",
-                "alias": "plain"
-            }
-        ]
     },
     {
         "name": "cucumber",
@@ -5739,7 +5708,7 @@
                 "line-wordmark"
             ]
         },
-        "color": "#3581E5",
+       "color": "#3581E5",
         "aliases": []
     },
     {
@@ -5990,9 +5959,7 @@
     },
     {
         "name": "githubcopilot",
-        "altnames": [
-            "github copilot"
-        ],
+        "altnames": ["github copilot"],
         "tags": [
             "automation",
             "AI",
@@ -7017,11 +6984,11 @@
             "svg": [
                 "original",
                 "plain",
-                "line"
+				"line"
             ],
             "font": [
                 "plain",
-                "line"
+				"line"
             ]
         },
         "color": "#997ff8",
@@ -7901,36 +7868,6 @@
             ]
         },
         "color": "#000000",
-        "aliases": []
-    },
-    {
-        "name": "jellyfin",
-        "altnames": [
-            "Jellyfin"
-        ],
-        "tags": [
-            "multimedia",
-            "streaming",
-            "server",
-            "open-source"
-        ],
-        "versions": {
-            "svg": [
-                "original",
-                "original-wordmark",
-                "plain",
-                "plain-wordmark",
-                "line",
-                "line-wordmark"
-            ],
-            "font": [
-                "plain",
-                "plain-wordmark",
-                "line",
-                "line-wordmark"
-            ]
-        },
-        "color": "#5580d0",
         "aliases": []
     },
     {
@@ -9416,7 +9353,7 @@
     {
         "name": "love2d",
         "altnames": [
-            "l\u00f6ve"
+            "löve"
         ],
         "tags": [
             "programming",
@@ -11929,36 +11866,6 @@
         ]
     },
     {
-        "name": "oraclecloudintegrator",
-        "altnames": [
-            "oic",
-            "oracleintegrationcloud",
-            "oracleintegration"
-        ],
-        "tags": [
-            "oracle",
-            "cloud",
-            "integration",
-            "api",
-            "enterprise"
-        ],
-        "versions": {
-            "svg": [
-                "original"
-            ],
-            "font": [
-                "original"
-            ]
-        },
-        "color": "#2D5967",
-        "aliases": [
-            {
-                "base": "original",
-                "alias": "plain"
-            }
-        ]
-    },
-    {
         "name": "ory",
         "altnames": [],
         "tags": [
@@ -12423,36 +12330,6 @@
             ]
         },
         "color": "#e72264",
-        "aliases": []
-    },
-    {
-        "name": "plausible",
-        "altnames": [
-            "Plausible Analytics"
-        ],
-        "tags": [
-            "analytics",
-            "metrics",
-            "open-source",
-            "web"
-        ],
-        "versions": {
-            "svg": [
-                "original",
-                "original-wordmark",
-                "plain",
-                "plain-wordmark",
-                "line",
-                "line-wordmark"
-            ],
-            "font": [
-                "plain",
-                "plain-wordmark",
-                "line",
-                "line-wordmark"
-            ]
-        },
-        "color": "#6e6ae8",
         "aliases": []
     },
     {
@@ -15139,7 +15016,7 @@
     {
         "name": "shadcn",
         "altnames": [],
-        "color": "#000000",
+        "color":"#000000",
         "tags": [
             "ui",
             "components",
@@ -15369,70 +15246,6 @@
             "tool",
             "security",
             "cloud",
-            "code-quality"
-        ],
-        "versions": {
-            "svg": [
-                "original",
-                "original-wordmark",
-                "plain-wordmark"
-            ],
-            "font": [
-                "original",
-                "plain-wordmark"
-            ]
-        },
-        "color": "#126ed3",
-        "aliases": [
-            {
-                "base": "original",
-                "alias": "plain"
-            }
-        ]
-    },
-    {
-        "name": "sonarqubecommunitybuild",
-        "altnames": [
-            "SonarQube Community Build",
-            "SonarQube Community Edition",
-            "sonarqubecommunity"
-        ],
-        "tags": [
-            "tool",
-            "security",
-            "code-quality",
-            "open-source"
-        ],
-        "versions": {
-            "svg": [
-                "original",
-                "original-wordmark",
-                "plain-wordmark"
-            ],
-            "font": [
-                "original",
-                "plain-wordmark"
-            ]
-        },
-        "color": "#126ed3",
-        "aliases": [
-            {
-                "base": "original",
-                "alias": "plain"
-            }
-        ]
-    },
-    {
-        "name": "sonarqubeforide",
-        "altnames": [
-            "SonarQube for IDE",
-            "sonarlint"
-        ],
-        "tags": [
-            "tool",
-            "security",
-            "ide",
-            "linter",
             "code-quality"
         ],
         "versions": {
@@ -15948,35 +15761,6 @@
         ]
     },
     {
-        "name": "statamic",
-        "altnames": [
-            "Statamic"
-        ],
-        "tags": [
-            "cms",
-            "php",
-            "laravel"
-        ],
-        "versions": {
-            "svg": [
-                "original",
-                "original-wordmark",
-                "plain",
-                "plain-wordmark",
-                "line",
-                "line-wordmark"
-            ],
-            "font": [
-                "plain",
-                "plain-wordmark",
-                "line",
-                "line-wordmark"
-            ]
-        },
-        "color": "#d4ff4c",
-        "aliases": []
-    },
-    {
         "name": "statuspage",
         "altnames": [
             "atlassian statuspage"
@@ -16465,7 +16249,7 @@
             }
         ]
     },
-    {
+        {
         "name": "systemd",
         "altnames": [],
         "tags": [
@@ -16882,7 +16666,7 @@
             ]
         },
         "color": "#e33332",
-        "aliases": []
+        "aliases":[]
     },
     {
         "name": "testrail",
@@ -16903,7 +16687,7 @@
             ]
         },
         "color": "#50d18d",
-        "aliases": [
+        "aliases":[
             {
                 "base": "original",
                 "alias": "plain"
@@ -18053,7 +17837,7 @@
             }
         ]
     },
-    {
+        {
         "name": "verilog",
         "altnames": [
             "verilog hdl"
@@ -18703,14 +18487,14 @@
             "graphics",
             "web",
             "3d"
-        ],
+         ],
         "versions": {
             "svg": [
                 "original"
             ],
-            "font": [
+           "font": [
                 "original"
-            ]
+           ]
         },
         "color": "#990000",
         "aliases": [
@@ -18991,7 +18775,7 @@
         "color": "#494949",
         "aliases": []
     },
-    {
+     {
         "name": "xai",
         "altnames": [
             "X AI",
@@ -19001,7 +18785,7 @@
             "AI",
             "assistant",
             "language-model",
-            "llm"
+            "llm"    
         ],
         "versions": {
             "svg": [
@@ -19073,35 +18857,6 @@
             ]
         },
         "color": "#fb7a24",
-        "aliases": []
-    },
-    {
-        "name": "xarray",
-        "altnames": [
-            "Xarray"
-        ],
-        "tags": [
-            "library",
-            "python",
-            "data-science"
-        ],
-        "versions": {
-            "svg": [
-                "original",
-                "original-wordmark",
-                "plain",
-                "plain-wordmark",
-                "line",
-                "line-wordmark"
-            ],
-            "font": [
-                "plain",
-                "plain-wordmark",
-                "line",
-                "line-wordmark"
-            ]
-        },
-        "color": "#16afb5",
         "aliases": []
     },
     {
