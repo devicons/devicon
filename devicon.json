@@ -1777,6 +1777,26 @@
         "aliases": []
     },
     {
+        "name": "blyx",
+        "altnames": [],
+        "tags": [
+            "programming",
+            "language",
+            "compiler"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#00a8ff",
+        "aliases": []
+    },
+    {
         "name": "bootstrap",
         "altnames": [],
         "tags": [
