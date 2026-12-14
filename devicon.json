@@ -11641,20 +11641,16 @@
             "svg": [
                 "original",
                 "original-wordmark",
+                "plain",
                 "plain-wordmark"
             ],
             "font": [
-                "original",
+                "plain",
                 "plain-wordmark"
             ]
         },
-        "color": "#EE0000",
-        "aliases": [
-            {
-                "base": "original",
-                "alias": "plain"
-            }
-        ]
+        "color": "#c22133",
+        "aliases": []
     },
     {
         "name": "openstack",
