@@ -11755,6 +11755,29 @@
         "aliases": []
     },
     {
+        "name": "openshift",
+        "altnames": [],
+        "tags": [
+            "cloud",
+            "container",
+            "kubernetes"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#c22133",
+        "aliases": []
+    },
+    {
         "name": "openstack",
         "altnames": [],
         "tags": [
