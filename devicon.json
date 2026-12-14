@@ -3335,6 +3335,37 @@
         "aliases": []
     },
     {
+        "name": "cubase",
+        "altnames": [
+            "Steinberg Cubase"
+        ],
+        "tags": [
+            "audio",
+            "daw",
+            "music",
+            "production",
+            "midi"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#C90526",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "cucumber",
         "altnames": [
             "cucumberjs"
@@ -5448,6 +5479,38 @@
         },
         "color": "#b3d133",
         "aliases": []
+    },
+    {
+        "name": "freebsd",
+        "altnames": [],
+        "tags": [
+            "os",
+            "unix",
+            "server",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#ab2b28",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "fsharp",
@@ -7839,6 +7902,36 @@
         "aliases": []
     },
     {
+        "name": "jellyfin",
+        "altnames": [
+            "Jellyfin"
+        ],
+        "tags": [
+            "multimedia",
+            "streaming",
+            "server",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#5580d0",
+        "aliases": []
+    },
+    {
         "name": "jenkins",
         "altnames": [
             "hudson"
@@ -9956,6 +10049,38 @@
         "aliases": []
     },
     {
+        "name": "mikrotik",
+        "altnames": [],
+        "tags": [
+            "networking",
+            "router",
+            "hardware"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#0e0e10",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "minitab",
         "altnames": [],
         "tags": [
@@ -11832,6 +11957,36 @@
         ]
     },
     {
+        "name": "oraclecloudintegrator",
+        "altnames": [
+            "oic",
+            "oracleintegrationcloud",
+            "oracleintegration"
+        ],
+        "tags": [
+            "oracle",
+            "cloud",
+            "integration",
+            "api",
+            "enterprise"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#2D5967",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "ory",
         "altnames": [],
         "tags": [
@@ -12296,6 +12451,36 @@
             ]
         },
         "color": "#e72264",
+        "aliases": []
+    },
+    {
+        "name": "plausible",
+        "altnames": [
+            "Plausible Analytics"
+        ],
+        "tags": [
+            "analytics",
+            "metrics",
+            "open-source",
+            "web"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#6e6ae8",
         "aliases": []
     },
     {
@@ -15203,6 +15388,101 @@
         ]
     },
     {
+        "name": "sonarqubecloud",
+        "altnames": [
+            "SonarQube Cloud",
+            "sonarcloud"
+        ],
+        "tags": [
+            "tool",
+            "security",
+            "cloud",
+            "code-quality"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#126ed3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "sonarqubecommunitybuild",
+        "altnames": [
+            "SonarQube Community Build",
+            "SonarQube Community Edition",
+            "sonarqubecommunity"
+        ],
+        "tags": [
+            "tool",
+            "security",
+            "code-quality",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#126ed3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "sonarqubeforide",
+        "altnames": [
+            "SonarQube for IDE",
+            "sonarlint"
+        ],
+        "tags": [
+            "tool",
+            "security",
+            "ide",
+            "linter",
+            "code-quality"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#126ed3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "sourceengine",
         "altnames": [
             "source engine"
@@ -15696,6 +15976,35 @@
         ]
     },
     {
+        "name": "statamic",
+        "altnames": [
+            "Statamic"
+        ],
+        "tags": [
+            "cms",
+            "php",
+            "laravel"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#d4ff4c",
+        "aliases": []
+    },
+    {
         "name": "statuspage",
         "altnames": [
             "atlassian statuspage"
@@ -16053,6 +16362,37 @@
             ]
         },
         "color": "#ff3e00",
+        "aliases": []
+    },
+    {
+        "name": "svg",
+        "altnames": [
+            "Scalable Vector Graphics"
+        ],
+        "tags": [
+            "vector",
+            "graphics",
+            "markup",
+            "web",
+            "standard"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#ffb13b",
         "aliases": []
     },
     {
@@ -18792,6 +19132,35 @@
             ]
         },
         "color": "#fb7a24",
+        "aliases": []
+    },
+    {
+        "name": "xarray",
+        "altnames": [
+            "Xarray"
+        ],
+        "tags": [
+            "library",
+            "python",
+            "data-science"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#16afb5",
         "aliases": []
     },
     {
