@@ -6523,12 +6523,7 @@
             ]
         },
         "color": "#feb672",
-        "aliases": [
-            {
-                "base": "original",
-                "alias": "plain"
-            }
-        ]
+        "aliases": []
     },
     {
         "name": "gradle",
