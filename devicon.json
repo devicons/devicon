@@ -16445,6 +16445,28 @@
         "aliases": []
     },
     {
+        "name": "surveymonkey",
+        "altnames": [],
+        "tags": [
+            "survey"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#008323",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "svelte",
         "altnames": [
             "sveltejs"
