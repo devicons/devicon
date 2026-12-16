@@ -6502,6 +6502,39 @@
         "aliases": []
     },
     {
+        "name": "gorm",
+        "altnames": [
+            "Grails GORM"
+        ],
+        "tags": [
+            "framework",
+            "groovy",
+            "jvm",
+            "database",
+            "orm"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#feb672",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "original-wordmark"
+            },
+            {
+                "base": "plain",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "gradle",
         "altnames": [
             "apachegradle",
