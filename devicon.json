@@ -2384,6 +2384,30 @@
         "aliases": []
     },
     {
+        "name": "circle",
+        "altnames": [
+            "circle-so"
+        ],
+        "tags": [
+            "community",
+            "platform"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#2e48c9",
+        "aliases": []
+    },
+    {
         "name": "circleci",
         "altnames": [],
         "tags": [
