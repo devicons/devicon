@@ -11505,6 +11505,29 @@
         "aliases": []
     },
     {
+        "name": "obsidian",
+        "altnames": [],
+        "tags": [
+            "markdown",
+            "notes",
+            "knowledge-base",
+            "documentation"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#6c31e3",
+        "aliases": []
+    },
+    {
         "name": "ocaml",
         "altnames": [],
         "tags": [
