@@ -1967,24 +1967,7 @@
             ]
         },
         "color": "#004482",
-        "aliases": [
-            {
-                "base": "plain",
-                "alias": "original"
-            },
-            {
-                "base": "plain",
-                "alias": "original-wordmark"
-            },
-            {
-                "base": "plain",
-                "alias": "plain-wordmark"
-            },
-            {
-                "base": "line",
-                "alias": "line-wordmark"
-            }
-        ]
+        "aliases": []
     },
     {
         "name": "cachyos",
