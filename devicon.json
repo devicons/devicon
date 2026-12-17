@@ -10018,6 +10018,24 @@
         "aliases": []
     },
     {
+        "name": "metasploit",
+        "altnames": [],
+        "tags": [
+            "security",
+            "penetration-testing"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "line"
+            ],
+            "font": []
+        },
+        "color": "#0f78b9",
+        "aliases": []
+    },
+    {
         "name": "meteor",
         "altnames": [
             "meteorjs"
