@@ -1,0 +1,31 @@
+name: Audit devicon.json consistency
+on:
+  pull_request:
+    paths:
+      - "devicon.json"
+      - "icons/**"
+      - ".github/scripts/audit_devicon.py"
+      - ".github/workflows/audit_devicon.yml"
+  push:
+    branches: [develop]
+    paths:
+      - "devicon.json"
+      - "icons/**"
+  schedule:
+    - cron: "0 6 * * 1"  # weekly drift check
+jobs:
+  audit:
+    name: Whole-repo devicon.json audit
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run audit script tests
+        run: python -m unittest discover -s .github/scripts -p "test_audit_devicon.py" -v
+
+      - name: Audit devicon.json against icons on disk
+        run: python ./.github/scripts/audit_devicon.py .
