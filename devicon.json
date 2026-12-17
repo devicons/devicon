@@ -232,7 +232,9 @@
         "versions": {
             "svg": [
                 "original",
-                "original-wordmark"
+                "plain",
+                "original-wordmark",
+                "plain-wordmark"
             ],
             "font": [
                 "plain",
@@ -584,7 +586,7 @@
                 "original",
                 "plain"
             ],
-            "font":[
+            "font": [
                 "plain"
             ]
         },
@@ -1238,7 +1240,8 @@
         ],
         "versions": {
             "svg": [
-                "original"
+                "original",
+                "plain"
             ],
             "font": [
                 "plain"
@@ -1286,7 +1289,8 @@
         ],
         "versions": {
             "svg": [
-                "original"
+                "original",
+                "plain"
             ],
             "font": [
                 "plain"
@@ -1524,7 +1528,8 @@
         ],
         "versions": {
             "svg": [
-                "original"
+                "original",
+                "plain"
             ],
             "font": [
                 "plain"
@@ -1998,7 +2003,8 @@
         ],
         "versions": {
             "svg": [
-                "original"
+                "original",
+                "plain"
             ],
             "font": [
                 "plain"
@@ -2474,9 +2480,9 @@
         "aliases": []
     },
     {
-        "name":"claudecode",
+        "name": "claudecode",
         "altnames": [],
-        "tags":[
+        "tags": [
             "ai",
             "coding",
             "assistant"
@@ -3684,7 +3690,8 @@
         ],
         "versions": {
             "svg": [
-                "original"
+                "original",
+                "plain"
             ],
             "font": [
                 "plain"
@@ -4442,8 +4449,10 @@
         ],
         "versions": {
             "svg": [
+                "original",
+                "plain",
                 "original-wordmark",
-                "original"
+                "plain-wordmark"
             ],
             "font": [
                 "plain-wordmark",
@@ -4764,7 +4773,9 @@
         "versions": {
             "svg": [
                 "original",
-                "original-wordmark"
+                "plain",
+                "original-wordmark",
+                "plain-wordmark"
             ],
             "font": [
                 "plain",
@@ -5763,7 +5774,7 @@
                 "line-wordmark"
             ]
         },
-       "color": "#3581E5",
+        "color": "#3581E5",
         "aliases": []
     },
     {
@@ -6014,7 +6025,9 @@
     },
     {
         "name": "githubcopilot",
-        "altnames": ["github copilot"],
+        "altnames": [
+            "github copilot"
+        ],
         "tags": [
             "automation",
             "AI",
@@ -6924,7 +6937,9 @@
         "versions": {
             "svg": [
                 "original",
-                "original-wordmark"
+                "plain",
+                "original-wordmark",
+                "plain-wordmark"
             ],
             "font": [
                 "plain",
@@ -7072,11 +7087,11 @@
             "svg": [
                 "original",
                 "plain",
-				"line"
+                "line"
             ],
             "font": [
                 "plain",
-				"line"
+                "line"
             ]
         },
         "color": "#997ff8",
@@ -7685,6 +7700,7 @@
             "svg": [
                 "original",
                 "plain",
+                "original-wordmark",
                 "plain-wordmark"
             ],
             "font": [
@@ -7936,9 +7952,7 @@
     },
     {
         "name": "jekyll",
-        "altnames": [
-            "jestjs"
-        ],
+        "altnames": [],
         "tags": [
             "ruby",
             "blog"
@@ -8323,7 +8337,8 @@
         "versions": {
             "svg": [
                 "original",
-                "original-wordmark"
+                "original-wordmark",
+                "plain-wordmark"
             ],
             "font": [
                 "original",
@@ -12796,7 +12811,8 @@
         ],
         "versions": {
             "svg": [
-                "original"
+                "original",
+                "plain"
             ],
             "font": [
                 "plain"
@@ -15293,7 +15309,7 @@
     {
         "name": "shadcn",
         "altnames": [],
-        "color":"#000000",
+        "color": "#000000",
         "tags": [
             "ui",
             "components",
@@ -16672,7 +16688,7 @@
             }
         ]
     },
-        {
+    {
         "name": "systemd",
         "altnames": [],
         "tags": [
@@ -17089,7 +17105,7 @@
             ]
         },
         "color": "#e33332",
-        "aliases":[]
+        "aliases": []
     },
     {
         "name": "testrail",
@@ -17110,7 +17126,7 @@
             ]
         },
         "color": "#50d18d",
-        "aliases":[
+        "aliases": [
             {
                 "base": "original",
                 "alias": "plain"
@@ -17719,9 +17735,7 @@
     },
     {
         "name": "typer",
-        "altnames": [
-            "fastapi"
-        ],
+        "altnames": [],
         "tags": [
             "cli"
         ],
@@ -18260,7 +18274,7 @@
             }
         ]
     },
-        {
+    {
         "name": "verilog",
         "altnames": [
             "verilog hdl"
@@ -18397,7 +18411,10 @@
             "svg": [
                 "original",
                 "plain",
-                "line"
+                "line",
+                "original-wordmark",
+                "plain-wordmark",
+                "line-wordmark"
             ],
             "font": [
                 "plain",
@@ -18910,14 +18927,14 @@
             "graphics",
             "web",
             "3d"
-         ],
+        ],
         "versions": {
             "svg": [
                 "original"
             ],
-           "font": [
+            "font": [
                 "original"
-           ]
+            ]
         },
         "color": "#990000",
         "aliases": [
@@ -19198,7 +19215,7 @@
         "color": "#494949",
         "aliases": []
     },
-     {
+    {
         "name": "xai",
         "altnames": [
             "X AI",
@@ -19208,7 +19225,7 @@
             "AI",
             "assistant",
             "language-model",
-            "llm"    
+            "llm"
         ],
         "versions": {
             "svg": [
