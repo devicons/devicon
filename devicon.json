@@ -1958,25 +1958,26 @@
         "versions": {
             "svg": [
                 "original",
+                "plain",
                 "line"
             ],
             "font": [
-                "original",
+                "plain",
                 "line"
             ]
         },
-        "color": "#a9bacd",
+        "color": "#004482",
         "aliases": [
             {
-                "base": "original",
+                "base": "plain",
+                "alias": "original"
+            },
+            {
+                "base": "plain",
                 "alias": "original-wordmark"
             },
             {
-                "base": "original",
-                "alias": "plain"
-            },
-            {
-                "base": "original",
+                "base": "plain",
                 "alias": "plain-wordmark"
             },
             {
@@ -2683,26 +2684,6 @@
             ]
         },
         "color": "#0e8a16",
-        "aliases": []
-    },
-    {
-        "name": "cmodern",
-        "altnames": [],
-        "tags": [
-            "language"
-        ],
-        "versions": {
-            "svg": [
-                "original",
-                "plain",
-                "line"
-            ],
-            "font": [
-                "plain",
-                "line"
-            ]
-        },
-        "color": "#004482",
         "aliases": []
     },
     {
