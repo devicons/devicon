@@ -9108,6 +9108,37 @@
         ]
     },
     {
+        "name": "leaflet",
+        "altnames": [
+            "leafletjs",
+            "leaflet.js"
+        ],
+        "tags": [
+            "javascript",
+            "library",
+            "map",
+            "gis"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#74b844",
+        "aliases": []
+    },
+    {
         "name": "lean4",
         "altnames": [
             "lean",
