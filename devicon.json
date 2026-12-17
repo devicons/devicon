@@ -2686,6 +2686,26 @@
         "aliases": []
     },
     {
+        "name": "cmodern",
+        "altnames": [],
+        "tags": [
+            "language"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#004482",
+        "aliases": []
+    },
+    {
         "name": "cobol",
         "altnames": [],
         "tags": [
