@@ -13271,6 +13271,26 @@
         ]
     },
     {
+        "name": "projectidx",
+        "altnames": [
+            "Project IDX"
+        ],
+        "tags": [
+            "ide"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#8964e8",
+        "aliases": []
+    },
+    {
         "name": "prolog",
         "altnames": [
             "swi-prolog"
