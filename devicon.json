@@ -823,6 +823,33 @@
         "aliases": []
     },
     {
+        "name": "apiplatform",
+        "altnames": [
+            "api-platform"
+        ],
+        "tags": [
+            "framework",
+            "php",
+            "api",
+            "rest",
+            "graphql"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#67CECE",
+        "aliases": []
+    },
+    {
         "name": "apl",
         "altnames": [
             "A Programming Language"
@@ -9785,6 +9812,27 @@
         ]
     },
     {
+        "name": "mastodon",
+        "altnames": [],
+        "tags": [
+            "social"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#6364ff",
+        "aliases": []
+    },
+    {
         "name": "materializecss",
         "altnames": [
             "materialize",
@@ -12304,6 +12352,36 @@
         ]
     },
     {
+        "name": "penpot",
+        "altnames": [],
+        "tags": [
+            "design",
+            "ui",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "perl",
         "altnames": [],
         "tags": [
@@ -13222,6 +13300,26 @@
                 "alias": "plain"
             }
         ]
+    },
+    {
+        "name": "projectidx",
+        "altnames": [
+            "Project IDX"
+        ],
+        "tags": [
+            "ide"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#8964e8",
+        "aliases": []
     },
     {
         "name": "prolog",
