@@ -823,6 +823,33 @@
         "aliases": []
     },
     {
+        "name": "apiplatform",
+        "altnames": [
+            "api-platform"
+        ],
+        "tags": [
+            "framework",
+            "php",
+            "api",
+            "rest",
+            "graphql"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#67CECE",
+        "aliases": []
+    },
+    {
         "name": "apl",
         "altnames": [
             "A Programming Language"
@@ -9752,6 +9779,27 @@
                 "alias": "plain"
             }
         ]
+    },
+    {
+        "name": "mastodon",
+        "altnames": [],
+        "tags": [
+            "social"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#6364ff",
+        "aliases": []
     },
     {
         "name": "materializecss",
