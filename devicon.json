@@ -9792,12 +9792,7 @@
             {
                 "base": "plain",
                 "alias": "original"
-            },
-            {
-                "base": "plain-wordmark",
-                "alias": "original-wordmark"
-            }
-        ]
+        "aliases": []
     },
     {
         "name": "materializecss",
