@@ -9770,6 +9770,29 @@
         ]
     },
     {
+        "name": "mastodon",
+        "altnames": [],
+        "tags": [
+            "social"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#6364ff",
+        "aliases": [
+            {
+                "base": "plain",
+                "alias": "original"
+            }
+        ]
+    },
+    {
         "name": "materializecss",
         "altnames": [
             "materialize",
