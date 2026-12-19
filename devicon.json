@@ -2395,6 +2395,36 @@
         "aliases": []
     },
     {
+        "name": "cilium",
+        "altnames": [],
+        "tags": [
+            "kubernetes",
+            "networking",
+            "security",
+            "observability",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#373737",
+        "aliases": []
+    },
+    {
         "name": "circle",
         "altnames": [
             "circle-so"
@@ -3033,6 +3063,35 @@
             ]
         },
         "color": "#e03875",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "containerd",
+        "altnames": [],
+        "tags": [
+            "container",
+            "runtime",
+            "kubernetes",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#000",
         "aliases": [
             {
                 "base": "original",
@@ -9195,6 +9254,37 @@
                 "alias": "plain"
             }
         ]
+    },
+    {
+        "name": "leaflet",
+        "altnames": [
+            "leafletjs",
+            "leaflet.js"
+        ],
+        "tags": [
+            "javascript",
+            "library",
+            "map",
+            "gis"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#74b844",
+        "aliases": []
     },
     {
         "name": "lean4",
@@ -18017,6 +18107,30 @@
         },
         "color": "#e95420",
         "aliases": []
+    },
+    {
+        "name": "umami",
+        "altnames": [],
+        "tags": [
+            "analytics",
+            "privacy",
+            "web"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "unifiedmodelinglanguage",
