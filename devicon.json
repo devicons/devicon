@@ -17620,6 +17620,25 @@
         "aliases": []
     },
     {
+        "name": "tibasic",
+        "tags": [
+            "programming",
+            "language",
+            "calculator"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#5b8b7b",
+        "aliases": []
+    },
+    {
         "name": "tigerbeetle",
         "altnames": [],
         "tags": [
