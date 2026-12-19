@@ -4833,6 +4833,36 @@
         "aliases": []
     },
     {
+        "name": "etcd",
+        "altnames": [],
+        "tags": [
+            "database",
+            "key-value",
+            "distributed",
+            "kubernetes",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#419eda",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "excalidraw",
         "altnames": [],
         "tags": [
