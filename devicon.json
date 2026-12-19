@@ -15624,6 +15624,26 @@
         "aliases": []
     },
     {
+        "name": "shipwright",
+        "altnames": [],
+        "tags": [
+            "container",
+            "build",
+            "devops"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#7c8fa4",
+        "aliases": []
+    },
+    {
         "name": "shopware",
         "altnames": [],
         "tags": [
