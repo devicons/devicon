@@ -17409,6 +17409,39 @@
         ]
     },
     {
+        "name": "thanos",
+        "altnames": [],
+        "tags": [
+            "monitoring",
+            "observability",
+            "prometheus",
+            "kubernetes",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#6d41ff",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "thealgorithms",
         "altnames": [],
         "tags": [
