@@ -9106,6 +9106,31 @@
         "aliases": []
     },
     {
+        "name": "kyverno",
+        "altnames": [],
+        "tags": [
+            "kubernetes",
+            "policy",
+            "security",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#3784c5",
+        "aliases": []
+    },
+    {
         "name": "labview",
         "altnames": [],
         "tags": [
