@@ -4966,6 +4966,38 @@
         ]
     },
     {
+        "name": "falco",
+        "altnames": [],
+        "tags": [
+            "security",
+            "runtime",
+            "kubernetes",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#00b4c8",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "fastapi",
         "altnames": [],
         "tags": [
