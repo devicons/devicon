@@ -2395,6 +2395,36 @@
         "aliases": []
     },
     {
+        "name": "cilium",
+        "altnames": [],
+        "tags": [
+            "kubernetes",
+            "networking",
+            "security",
+            "observability",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#373737",
+        "aliases": []
+    },
+    {
         "name": "circle",
         "altnames": [
             "circle-so"
