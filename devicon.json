@@ -14920,6 +14920,35 @@
         "aliases": []
     },
     {
+        "name": "rook",
+        "altnames": [],
+        "tags": [
+            "storage",
+            "ceph",
+            "kubernetes",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#0091bd",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "ros",
         "altnames": [
             "robotoperatingsystem"
