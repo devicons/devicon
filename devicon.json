@@ -9318,6 +9318,31 @@
         "aliases": []
     },
     {
+        "name": "linkerd",
+        "altnames": [],
+        "tags": [
+            "service-mesh",
+            "proxy",
+            "kubernetes",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#2beda7",
+        "aliases": []
+    },
+    {
         "name": "linux",
         "altnames": [],
         "tags": [
