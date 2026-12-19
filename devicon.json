@@ -18048,6 +18048,30 @@
         "aliases": []
     },
     {
+        "name": "umami",
+        "altnames": [],
+        "tags": [
+            "analytics",
+            "privacy",
+            "web"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "unifiedmodelinglanguage",
         "altnames": [
             "uml",
