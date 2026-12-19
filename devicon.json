@@ -15625,7 +15625,9 @@
     },
     {
         "name": "shipwright",
-        "altnames": [],
+        "altnames": [
+            "shipwright-io"
+        ],
         "tags": [
             "container",
             "build",
