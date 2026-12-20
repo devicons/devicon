@@ -3316,6 +3316,33 @@
         ]
     },
     {
+        "name": "crio",
+        "altnames": [
+            "cri-o"
+        ],
+        "tags": [
+            "container",
+            "runtime",
+            "kubernetes",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#294172",
+        "aliases": []
+    },
+    {
         "name": "crystal",
         "altnames": [
             "crystallang"
