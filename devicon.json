@@ -3316,6 +3316,33 @@
         ]
     },
     {
+        "name": "crio",
+        "altnames": [
+            "cri-o"
+        ],
+        "tags": [
+            "container",
+            "runtime",
+            "kubernetes",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#294172",
+        "aliases": []
+    },
+    {
         "name": "crystal",
         "altnames": [
             "crystallang"
@@ -9708,6 +9735,31 @@
             ]
         },
         "color": "#fec514",
+        "aliases": []
+    },
+    {
+        "name": "longhorn",
+        "altnames": [],
+        "tags": [
+            "kubernetes",
+            "storage",
+            "block-storage",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#5f224a",
         "aliases": []
     },
     {
