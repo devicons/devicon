@@ -17171,6 +17171,36 @@
         ]
     },
     {
+        "name": "tailscale",
+        "altnames": [],
+        "tags": [
+            "vpn",
+            "networking",
+            "security"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#232222",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "tailwindcss",
         "altnames": [],
         "tags": [
