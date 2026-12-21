@@ -8959,6 +8959,31 @@
         "aliases": []
     },
     {
+        "name": "knative",
+        "altnames": [],
+        "tags": [
+            "kubernetes",
+            "serverless",
+            "eventing",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#0865ad",
+        "aliases": []
+    },
+    {
         "name": "knexjs",
         "altnames": [],
         "tags": [
