@@ -18712,6 +18712,31 @@
         ]
     },
     {
+        "name": "vector",
+        "altnames": [],
+        "tags": [
+            "observability",
+            "logs",
+            "metrics",
+            "pipeline"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#10e7ff",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "veevalidate",
         "altnames": [],
         "tags": [
