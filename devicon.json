@@ -10409,6 +10409,34 @@
         ]
     },
     {
+        "name": "microsoftentraid",
+        "altnames": [
+            "entraid",
+            "Microsoft Entra ID",
+            "azuread",
+            "Azure Active Directory"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "auth",
+            "security"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#0294e4",
+        "aliases": []
+    },
+    {
         "name": "microsoftgraph",
         "altnames": [
             "Microsoft Graph",
@@ -18729,6 +18757,31 @@
             ]
         },
         "color": "#ffd814",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "vector",
+        "altnames": [],
+        "tags": [
+            "observability",
+            "logs",
+            "metrics",
+            "pipeline"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#10e7ff",
         "aliases": [
             {
                 "base": "original",
