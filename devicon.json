@@ -18123,6 +18123,31 @@
         "aliases": []
     },
     {
+        "name": "trino",
+        "altnames": [],
+        "tags": [
+            "sql",
+            "database",
+            "analytics",
+            "query",
+            "bigdata"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#dd00a1",
+        "aliases": []
+    },
+    {
         "name": "trpc",
         "altnames": [
             "Typescript Remote Procedure Call"
