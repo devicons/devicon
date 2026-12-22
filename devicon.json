@@ -6657,6 +6657,32 @@
         "aliases": []
     },
     {
+        "name": "googleforms",
+        "altnames": [
+            "Google Forms",
+            "Google Form",
+            "Forms"
+        ],
+        "tags": [
+            "google",
+            "forms",
+            "survey",
+            "productivity",
+            "web"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#6a64fd",
+        "aliases": []
+    },
+    {
         "name": "goravel",
         "altnames": [],
         "tags": [
