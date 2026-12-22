@@ -16111,6 +16111,35 @@
         ]
     },
     {
+        "name": "sonarqubeserver",
+        "altnames": [
+            "SonarQube Server"
+        ],
+        "tags": [
+            "tool",
+            "security",
+            "code-quality"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#126ed3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "sourceengine",
         "altnames": [
             "source engine"
