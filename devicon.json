@@ -7725,6 +7725,33 @@
         "aliases": []
     },
     {
+        "name": "imba",
+        "altnames": [],
+        "tags": [
+            "language",
+            "framework",
+            "javascript"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#16cec6",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "inertiajs",
         "altnames": [
             "inertia.js"
