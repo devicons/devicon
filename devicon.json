@@ -14955,6 +14955,42 @@
         ]
     },
     {
+        "name": "remixide",
+        "altnames": [
+            "Remix IDE",
+            "Remix Ethereum"
+        ],
+        "tags": [
+            "ide",
+            "ethereum",
+            "solidity",
+            "blockchain",
+            "web3",
+            "smart-contracts"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#64c4ff",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "render",
         "altnames": [],
         "tags": [
