@@ -4207,6 +4207,29 @@
         "aliases": []
     },
     {
+        "name": "discordpy",
+        "altnames": [
+            "discord.py"
+        ],
+        "tags": [
+            "python",
+            "discord",
+            "api_wrapper",
+            "asyncio"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#387ab2",
+        "aliases": []
+    },
+    {
         "name": "django",
         "altnames": [],
         "tags": [],
