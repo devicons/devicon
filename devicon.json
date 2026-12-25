@@ -16527,6 +16527,34 @@
         ]
     },
     {
+        "name": "springtools",
+        "altnames": [
+            "spring tool suite",
+            "sts"
+        ],
+        "tags": [
+            "ide",
+            "java",
+            "spring",
+            "eclipse",
+            "framework"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#77bd43",
+        "aliases": []
+    },
+    {
         "name": "spss",
         "altnames": [
             "ibmspss"
