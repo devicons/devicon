@@ -751,6 +751,33 @@
         ]
     },
     {
+        "name": "apachesolr",
+        "altnames": [],
+        "tags": [
+            "data",
+            "server",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#d9411e",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "apachespark",
         "altnames": [],
         "tags": [
