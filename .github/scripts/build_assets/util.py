@@ -59,17 +59,26 @@ def find_object_added_in_pr(icons: List[dict], pr_title: str):
     entry's value matching the name in the pr_title.
     :raise If no object can be found, raise an Exception.
     """
-    try:
-        pattern = re.compile(r"(?<=^new icon: )\w+ (?=\(.+\))|(?<=^update icon: )\w+ (?=\(.+\))", re.I)
-        icon_name_index = 0
-        icon_name = pattern.findall(pr_title)[icon_name_index].lower().strip()  # should only have one match
-        icon = [icon for icon in icons if icon["name"] == icon_name][0]
-        return icon
-    except IndexError as e:  # there are no match in the findall()
-        print(e)
-        message = "util.find_object_added_in_pr: Couldn't find an icon matching the name in the PR title.\n" \
+    pattern = re.compile(r"(?<=^new icon: )\w+ (?=\(.+\))|(?<=^update icon: )\w+ (?=\(.+\))", re.I)
+    matches = pattern.findall(pr_title)
+    if not matches:
+        message = (
+            "util.find_object_added_in_pr: PR title does not match the expected format "
+            "'new icon: <name> (<versions>)' or 'update icon: <name> (<versions>)'.\n"
             f"PR title is: '{pr_title}'"
+        )
         raise Exception(message)
+
+    icon_name = matches[0].lower().strip()
+    matching_icons = [icon for icon in icons if icon["name"] == icon_name]
+    if not matching_icons:
+        message = (
+            f"util.find_object_added_in_pr: Couldn't find an icon named '{icon_name}' in devicon.json.\n"
+            f"PR title is: '{pr_title}'"
+        )
+        raise Exception(message)
+
+    return matching_icons[0]
 
 
 def is_svg_in_font_attribute(svg_file_path: Path, devicon_object: dict): 
