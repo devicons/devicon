@@ -16636,6 +16636,33 @@
         "aliases": []
     },
     {
+        "name": "squid",
+        "altnames": [
+            "squid-cache",
+            "squidcache"
+        ],
+        "tags": [
+            "proxy",
+            "caching",
+            "network",
+            "http"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#69c",
+        "aliases": []
+    },
+    {
         "name": "ssh",
         "altnames": [
             "secureshell"
