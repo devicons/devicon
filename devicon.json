@@ -5259,6 +5259,29 @@
         "aliases": []
     },
     {
+        "name": "fediverse",
+        "altnames": [
+            "ActivityPub"
+        ],
+        "tags": [
+            "social",
+            "activitypub",
+            "decentralized",
+            "protocol"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#a730b8",
+        "aliases": []
+    },
+    {
         "name": "fedora",
         "altnames": [],
         "tags": [
