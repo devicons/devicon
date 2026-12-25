@@ -16572,6 +16572,30 @@
         "aliases": []
     },
     {
+        "name": "sql",
+        "altnames": [
+            "structuredquerylanguage"
+        ],
+        "tags": [
+            "database",
+            "language",
+            "sql"
+        ],
+        "versions": {
+            "svg": [
+                "original-wordmark",
+                "plain-wordmark",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain-wordmark",
+                "line-wordmark"
+            ]
+        },
+        "color": "#ffffff",
+        "aliases": []
+    },
+    {
         "name": "sqlalchemy",
         "altnames": [],
         "tags": [
