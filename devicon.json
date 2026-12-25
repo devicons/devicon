@@ -751,6 +751,33 @@
         ]
     },
     {
+        "name": "apachesolr",
+        "altnames": [],
+        "tags": [
+            "data",
+            "server",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#d9411e",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "apachespark",
         "altnames": [],
         "tags": [
@@ -1320,6 +1347,32 @@
             ]
         },
         "color": "#005ba1",
+        "aliases": []
+    },
+    {
+        "name": "azureopenai",
+        "altnames": [
+            "azure openai",
+            "azure openai service"
+        ],
+        "tags": [
+            "azure",
+            "openai",
+            "ai",
+            "cloud",
+            "ml",
+            "llm"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#0078d4",
         "aliases": []
     },
     {
@@ -4203,6 +4256,29 @@
         "aliases": []
     },
     {
+        "name": "discordpy",
+        "altnames": [
+            "discord.py"
+        ],
+        "tags": [
+            "python",
+            "discord",
+            "api_wrapper",
+            "asyncio"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#387ab2",
+        "aliases": []
+    },
+    {
         "name": "django",
         "altnames": [],
         "tags": [],
@@ -6679,6 +6755,32 @@
         "aliases": []
     },
     {
+        "name": "googleforms",
+        "altnames": [
+            "Google Forms",
+            "Google Form",
+            "Forms"
+        ],
+        "tags": [
+            "google",
+            "forms",
+            "survey",
+            "productivity",
+            "web"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#6a64fd",
+        "aliases": []
+    },
+    {
         "name": "goravel",
         "altnames": [],
         "tags": [
@@ -7721,6 +7823,33 @@
         "aliases": []
     },
     {
+        "name": "imba",
+        "altnames": [],
+        "tags": [
+            "language",
+            "framework",
+            "javascript"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#16cec6",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "inertiajs",
         "altnames": [
             "inertia.js"
@@ -8437,6 +8566,36 @@
         },
         "color": "#8dc63f",
         "aliases": []
+    },
+    {
+        "name": "judge0",
+        "altnames": [],
+        "tags": [
+            "tool",
+            "api",
+            "compiler"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "jule",
@@ -10429,6 +10588,34 @@
                 "alias": "plain-wordmark"
             }
         ]
+    },
+    {
+        "name": "microsoftentraid",
+        "altnames": [
+            "entraid",
+            "Microsoft Entra ID",
+            "azuread",
+            "Azure Active Directory"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "auth",
+            "security"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#0294e4",
+        "aliases": []
     },
     {
         "name": "microsoftgraph",
@@ -14817,6 +15004,42 @@
         ]
     },
     {
+        "name": "remixide",
+        "altnames": [
+            "Remix IDE",
+            "Remix Ethereum"
+        ],
+        "tags": [
+            "ide",
+            "ethereum",
+            "solidity",
+            "blockchain",
+            "web3",
+            "smart-contracts"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#64c4ff",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "render",
         "altnames": [],
         "tags": [
@@ -16057,6 +16280,35 @@
             "security",
             "ide",
             "linter",
+            "code-quality"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#126ed3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "sonarqubeserver",
+        "altnames": [
+            "SonarQube Server"
+        ],
+        "tags": [
+            "tool",
+            "security",
             "code-quality"
         ],
         "versions": {
@@ -18090,6 +18342,31 @@
         "aliases": []
     },
     {
+        "name": "trino",
+        "altnames": [],
+        "tags": [
+            "sql",
+            "database",
+            "analytics",
+            "query",
+            "bigdata"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#dd00a1",
+        "aliases": []
+    },
+    {
         "name": "trpc",
         "altnames": [
             "Typescript Remote Procedure Call"
@@ -18726,6 +19003,31 @@
             ]
         },
         "color": "#ffd814",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "vector",
+        "altnames": [],
+        "tags": [
+            "observability",
+            "logs",
+            "metrics",
+            "pipeline"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#10e7ff",
         "aliases": [
             {
                 "base": "original",
