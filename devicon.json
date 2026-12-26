@@ -4995,6 +4995,28 @@
         "aliases": []
     },
     {
+        "name": "espressif",
+        "altnames": [
+            "esp32",
+            "esp-idf"
+        ],
+        "tags": [
+            "iot",
+            "embedded",
+            "microcontroller"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#e8362d",
+        "aliases": []
+    },
+    {
         "name": "etcd",
         "altnames": [],
         "tags": [
