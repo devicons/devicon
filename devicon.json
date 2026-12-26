@@ -10155,6 +10155,29 @@
         ]
     },
     {
+        "name": "mamba",
+        "altnames": [
+            "micromamba"
+        ],
+        "tags": [
+            "package-manager",
+            "conda",
+            "python"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#1c1c19",
+        "aliases": []
+    },
+    {
         "name": "mapbox",
         "altnames": [],
         "tags": [
