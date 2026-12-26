@@ -5259,6 +5259,29 @@
         "aliases": []
     },
     {
+        "name": "fediverse",
+        "altnames": [
+            "ActivityPub"
+        ],
+        "tags": [
+            "social",
+            "activitypub",
+            "decentralized",
+            "protocol"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#a730b8",
+        "aliases": []
+    },
+    {
         "name": "fedora",
         "altnames": [],
         "tags": [
@@ -16636,6 +16659,33 @@
         "aliases": []
     },
     {
+        "name": "squid",
+        "altnames": [
+            "squid-cache",
+            "squidcache"
+        ],
+        "tags": [
+            "proxy",
+            "caching",
+            "network",
+            "http"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#69c",
+        "aliases": []
+    },
+    {
         "name": "ssh",
         "altnames": [
             "secureshell"
@@ -19597,6 +19647,34 @@
                 "alias": "plain-wordmark"
             }
         ]
+    },
+    {
+        "name": "wails",
+        "altnames": [
+            "wails.io"
+        ],
+        "tags": [
+            "go",
+            "golang",
+            "desktop",
+            "framework",
+            "gui",
+            "cross-platform"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#df0000",
+        "aliases": []
     },
     {
         "name": "wakatime",
