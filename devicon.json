@@ -20548,6 +20548,28 @@
         "aliases": []
     },
     {
+        "name": "zabbix",
+        "altnames": [],
+        "tags": [
+            "monitoring",
+            "observability"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#d40000",
+        "aliases": []
+    },
+    {
         "name": "zed",
         "altnames": [],
         "tags": [
