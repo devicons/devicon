@@ -722,6 +722,31 @@
         ]
     },
     {
+        "name": "apachejmeter",
+        "altnames": [
+            "jmeter"
+        ],
+        "tags": [
+            "testing",
+            "performance",
+            "load-testing"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#d22128",
+        "aliases": []
+    },
+    {
         "name": "apachekafka",
         "altnames": [],
         "tags": [
