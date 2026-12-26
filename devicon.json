@@ -19663,6 +19663,29 @@
         ]
     },
     {
+        "name": "wagtail",
+        "altnames": [],
+        "tags": [
+            "cms",
+            "python",
+            "django"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#000000",
+        "aliases": []
+    },
+    {
         "name": "wails",
         "altnames": [
             "wails.io"
