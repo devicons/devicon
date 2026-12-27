@@ -17679,6 +17679,27 @@
         "aliases": []
     },
     {
+        "name": "teal",
+        "altnames": [
+            "tl"
+        ],
+        "tags": [
+            "language",
+            "lua"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#00a4af",
+        "aliases": []
+    },
+    {
         "name": "teamcity",
         "altnames": [],
         "tags": [
@@ -17913,6 +17934,29 @@
                 "alias": "plain-wordmark"
             }
         ]
+    },
+    {
+        "name": "testcafe",
+        "altnames": [],
+        "tags": [
+            "testing",
+            "e2e",
+            "automation"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#36b6e5",
+        "aliases": []
     },
     {
         "name": "testinglibrary",
