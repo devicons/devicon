@@ -14856,6 +14856,37 @@
         "aliases": []
     },
     {
+        "name": "recoil",
+        "altnames": [
+            "recoiljs"
+        ],
+        "tags": [
+            "state-management",
+            "react"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#1c1e21",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "rect",
         "altnames": [
             "rectlang"
