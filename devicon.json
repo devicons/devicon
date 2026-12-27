@@ -19860,6 +19860,28 @@
         "aliases": []
     },
     {
+        "name": "webdriverio",
+        "altnames": [
+            "wdio"
+        ],
+        "tags": [
+            "testing",
+            "automation",
+            "browser"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#ea5906",
+        "aliases": []
+    },
+    {
         "name": "webflow",
         "altnames": [],
         "tags": [
