@@ -19688,6 +19688,29 @@
         ]
     },
     {
+        "name": "wagtail",
+        "altnames": [],
+        "tags": [
+            "cms",
+            "python",
+            "django"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#000",
+        "aliases": []
+    },
+    {
         "name": "wails",
         "altnames": [
             "wails.io"
@@ -19859,6 +19882,28 @@
             ]
         },
         "color": "#f16822",
+        "aliases": []
+    },
+    {
+        "name": "webdriverio",
+        "altnames": [
+            "wdio"
+        ],
+        "tags": [
+            "testing",
+            "automation",
+            "browser"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#ea5906",
         "aliases": []
     },
     {
