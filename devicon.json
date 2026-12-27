@@ -6999,6 +6999,38 @@
         "aliases": []
     },
     {
+        "name": "grav",
+        "altnames": [
+            "gravcms"
+        ],
+        "tags": [
+            "cms",
+            "php",
+            "flat-file"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "groovy",
         "altnames": [
             "groovylang",
@@ -17704,6 +17736,27 @@
         "aliases": []
     },
     {
+        "name": "teal",
+        "altnames": [
+            "tl"
+        ],
+        "tags": [
+            "language",
+            "lua"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#00a4af",
+        "aliases": []
+    },
+    {
         "name": "teamcity",
         "altnames": [],
         "tags": [
@@ -17726,6 +17779,36 @@
         },
         "color": "#000000",
         "aliases": []
+    },
+    {
+        "name": "telegraf",
+        "altnames": [],
+        "tags": [
+            "monitoring",
+            "metrics",
+            "influxdb"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#020a47",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "teleport",
@@ -17908,6 +17991,29 @@
                 "alias": "plain-wordmark"
             }
         ]
+    },
+    {
+        "name": "testcafe",
+        "altnames": [],
+        "tags": [
+            "testing",
+            "e2e",
+            "automation"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#36b6e5",
+        "aliases": []
     },
     {
         "name": "testinglibrary",
@@ -20570,6 +20676,28 @@
             ]
         },
         "color": "#ffffff",
+        "aliases": []
+    },
+    {
+        "name": "zabbix",
+        "altnames": [],
+        "tags": [
+            "monitoring",
+            "observability"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#d40000",
         "aliases": []
     },
     {
