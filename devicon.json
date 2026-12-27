@@ -17906,6 +17906,29 @@
         ]
     },
     {
+        "name": "testcafe",
+        "altnames": [],
+        "tags": [
+            "testing",
+            "e2e",
+            "automation"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#36b6e5",
+        "aliases": []
+    },
+    {
         "name": "testinglibrary",
         "altnames": [
             "testing-library",
