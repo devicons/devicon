@@ -19991,6 +19991,29 @@
         "aliases": []
     },
     {
+        "name": "webcomponents",
+        "altnames": [
+            "web components",
+            "custom elements"
+        ],
+        "tags": [
+            "web",
+            "standard",
+            "ui"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#166da5",
+        "aliases": []
+    },
+    {
         "name": "webdriverio",
         "altnames": [
             "wdio"
