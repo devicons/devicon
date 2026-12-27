@@ -17679,6 +17679,27 @@
         "aliases": []
     },
     {
+        "name": "teal",
+        "altnames": [
+            "tl"
+        ],
+        "tags": [
+            "language",
+            "lua"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#00a4af",
+        "aliases": []
+    },
+    {
         "name": "teamcity",
         "altnames": [],
         "tags": [
