@@ -7239,6 +7239,28 @@
         "aliases": []
     },
     {
+        "name": "hack",
+        "altnames": [
+            "hacklang"
+        ],
+        "tags": [
+            "language",
+            "php",
+            "hhvm"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#221f20",
+        "aliases": []
+    },
+    {
         "name": "hadoop",
         "altnames": [
             "Apache Hadoop"
@@ -12314,6 +12336,29 @@
             ]
         },
         "color": "#6c31e3",
+        "aliases": []
+    },
+    {
+        "name": "obsstudio",
+        "altnames": [
+            "obs"
+        ],
+        "tags": [
+            "streaming",
+            "recording",
+            "video",
+            "broadcasting"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#302e31",
         "aliases": []
     },
     {
