@@ -10842,6 +10842,34 @@
         ]
     },
     {
+        "name": "millionjs",
+        "altnames": [
+            "million"
+        ],
+        "tags": [
+            "react",
+            "javascript",
+            "performance",
+            "virtual-dom"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#9a68df",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "minitab",
         "altnames": [],
         "tags": [
