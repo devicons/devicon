@@ -5014,7 +5014,12 @@
             ]
         },
         "color": "#e8362d",
-        "aliases": []
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "etcd",
