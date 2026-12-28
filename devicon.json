@@ -12311,6 +12311,29 @@
         "aliases": []
     },
     {
+        "name": "obsstudio",
+        "altnames": [
+            "obs"
+        ],
+        "tags": [
+            "streaming",
+            "recording",
+            "video",
+            "broadcasting"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#302e31",
+        "aliases": []
+    },
+    {
         "name": "ocaml",
         "altnames": [],
         "tags": [
