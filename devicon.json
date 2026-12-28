@@ -9991,6 +9991,31 @@
         "aliases": []
     },
     {
+        "name": "locust",
+        "altnames": [],
+        "tags": [
+            "testing",
+            "load-testing",
+            "performance",
+            "python"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#b8ee4b",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "lodash",
         "altnames": [],
         "tags": [
@@ -14968,6 +14993,37 @@
         "aliases": []
     },
     {
+        "name": "recoil",
+        "altnames": [
+            "recoiljs"
+        ],
+        "tags": [
+            "state-management",
+            "react"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#1c1e21",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "rect",
         "altnames": [
             "rectlang"
@@ -17935,6 +17991,29 @@
         ]
     },
     {
+        "name": "temurin",
+        "altnames": [
+            "eclipse-temurin",
+            "adoptium"
+        ],
+        "tags": [
+            "java",
+            "jdk",
+            "runtime"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#fe1464",
+        "aliases": []
+    },
+    {
         "name": "tensorflow",
         "altnames": [],
         "tags": [
@@ -19731,6 +19810,26 @@
             ]
         },
         "color": "#41B883",
+        "aliases": []
+    },
+    {
+        "name": "vuepress",
+        "altnames": [],
+        "tags": [
+            "static-site-generator",
+            "documentation",
+            "vuejs"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#2f9869",
         "aliases": []
     },
     {
