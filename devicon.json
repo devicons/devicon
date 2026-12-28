@@ -18905,6 +18905,34 @@
         "aliases": []
     },
     {
+        "name": "unison",
+        "altnames": [
+            "unisonlang"
+        ],
+        "tags": [
+            "language",
+            "functional"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#515258",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "unity",
         "altnames": [],
         "tags": [
