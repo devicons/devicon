@@ -19754,6 +19754,26 @@
         "aliases": []
     },
     {
+        "name": "vuepress",
+        "altnames": [],
+        "tags": [
+            "static-site-generator",
+            "documentation",
+            "vuejs"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#2f9869",
+        "aliases": []
+    },
+    {
         "name": "vuestorefront",
         "altnames": [],
         "tags": [
