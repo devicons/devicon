@@ -15332,6 +15332,29 @@
         "aliases": []
     },
     {
+        "name": "riscv",
+        "altnames": [
+            "risc-v"
+        ],
+        "tags": [
+            "isa",
+            "architecture",
+            "hardware"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#283272",
+        "aliases": []
+    },
+    {
         "name": "rocksdb",
         "altnames": [],
         "tags": [
