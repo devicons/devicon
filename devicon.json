@@ -722,6 +722,31 @@
         ]
     },
     {
+        "name": "apachejmeter",
+        "altnames": [
+            "jmeter"
+        ],
+        "tags": [
+            "testing",
+            "performance",
+            "load-testing"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#d22128",
+        "aliases": []
+    },
+    {
         "name": "apachekafka",
         "altnames": [],
         "tags": [
@@ -4995,6 +5020,33 @@
         "aliases": []
     },
     {
+        "name": "espressif",
+        "altnames": [
+            "esp32",
+            "esp-idf"
+        ],
+        "tags": [
+            "iot",
+            "embedded",
+            "microcontroller"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#e8362d",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "etcd",
         "altnames": [],
         "tags": [
@@ -6972,6 +7024,38 @@
         },
         "color": "#e434aa",
         "aliases": []
+    },
+    {
+        "name": "grav",
+        "altnames": [
+            "gravcms"
+        ],
+        "tags": [
+            "cms",
+            "php",
+            "flat-file"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "groovy",
@@ -9877,6 +9961,31 @@
         },
         "color": "#5A90B6",
         "aliases": []
+    },
+    {
+        "name": "locust",
+        "altnames": [],
+        "tags": [
+            "testing",
+            "load-testing",
+            "performance",
+            "python"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#b8ee4b",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "lodash",
@@ -17724,6 +17833,36 @@
         "aliases": []
     },
     {
+        "name": "telegraf",
+        "altnames": [],
+        "tags": [
+            "monitoring",
+            "metrics",
+            "influxdb"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#020a47",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "teleport",
         "altnames": [],
         "tags": [
@@ -17791,6 +17930,29 @@
                 "alias": "plain-wordmark"
             }
         ]
+    },
+    {
+        "name": "temurin",
+        "altnames": [
+            "eclipse-temurin",
+            "adoptium"
+        ],
+        "tags": [
+            "java",
+            "jdk",
+            "runtime"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#fe1464",
+        "aliases": []
     },
     {
         "name": "tensorflow",
@@ -17904,6 +18066,29 @@
                 "alias": "plain-wordmark"
             }
         ]
+    },
+    {
+        "name": "testcafe",
+        "altnames": [],
+        "tags": [
+            "testing",
+            "e2e",
+            "automation"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#36b6e5",
+        "aliases": []
     },
     {
         "name": "testinglibrary",
@@ -19901,6 +20086,29 @@
         "aliases": []
     },
     {
+        "name": "webcomponents",
+        "altnames": [
+            "web components",
+            "custom elements"
+        ],
+        "tags": [
+            "web",
+            "standard",
+            "ui"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#166da5",
+        "aliases": []
+    },
+    {
         "name": "webdriverio",
         "altnames": [
             "wdio"
@@ -20586,6 +20794,28 @@
             ]
         },
         "color": "#ffffff",
+        "aliases": []
+    },
+    {
+        "name": "zabbix",
+        "altnames": [],
+        "tags": [
+            "monitoring",
+            "observability"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#d40000",
         "aliases": []
     },
     {
