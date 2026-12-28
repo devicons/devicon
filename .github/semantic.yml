@@ -1,0 +1,3 @@
+# PR titles are validated by the PR Title workflow.
+# The Semantic PR app rejects Devicon's `new icon:` title format.
+enabled: false
