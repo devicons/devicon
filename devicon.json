@@ -692,6 +692,34 @@
         "aliases": []
     },
     {
+        "name": "apachehive",
+        "altnames": [
+            "hive"
+        ],
+        "tags": [
+            "apache",
+            "database",
+            "datawarehouse",
+            "sql",
+            "hadoop",
+            "analytics"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#fdee21",
+        "aliases": []
+    },
+    {
         "name": "apacheignite",
         "altnames": [
             "Ignite"
