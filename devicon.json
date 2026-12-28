@@ -7239,6 +7239,28 @@
         "aliases": []
     },
     {
+        "name": "hack",
+        "altnames": [
+            "hacklang"
+        ],
+        "tags": [
+            "language",
+            "php",
+            "hhvm"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#221f20",
+        "aliases": []
+    },
+    {
         "name": "hadoop",
         "altnames": [
             "Apache Hadoop"
