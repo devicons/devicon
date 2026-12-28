@@ -12933,6 +12933,28 @@
         "aliases": []
     },
     {
+        "name": "paraview",
+        "altnames": [],
+        "tags": [
+            "visualization",
+            "scientific"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#1b4678",
+        "aliases": []
+    },
+    {
         "name": "passport",
         "altnames": [
             "passportjs"
