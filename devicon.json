@@ -692,6 +692,34 @@
         "aliases": []
     },
     {
+        "name": "apachehive",
+        "altnames": [
+            "hive"
+        ],
+        "tags": [
+            "apache",
+            "database",
+            "datawarehouse",
+            "sql",
+            "hadoop",
+            "analytics"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#fdee21",
+        "aliases": []
+    },
+    {
         "name": "apacheignite",
         "altnames": [
             "Ignite"
@@ -720,6 +748,31 @@
                 "alias": "plain"
             }
         ]
+    },
+    {
+        "name": "apachejmeter",
+        "altnames": [
+            "jmeter"
+        ],
+        "tags": [
+            "testing",
+            "performance",
+            "load-testing"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#d22128",
+        "aliases": []
     },
     {
         "name": "apachekafka",
@@ -5027,6 +5080,33 @@
         "aliases": []
     },
     {
+        "name": "espressif",
+        "altnames": [
+            "esp32",
+            "esp-idf"
+        ],
+        "tags": [
+            "iot",
+            "embedded",
+            "microcontroller"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#e8362d",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "etcd",
         "altnames": [],
         "tags": [
@@ -7006,6 +7086,38 @@
         "aliases": []
     },
     {
+        "name": "grav",
+        "altnames": [
+            "gravcms"
+        ],
+        "tags": [
+            "cms",
+            "php",
+            "flat-file"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "groovy",
         "altnames": [
             "groovylang",
@@ -7156,6 +7268,28 @@
             ]
         },
         "color": "#eb4a4b",
+        "aliases": []
+    },
+    {
+        "name": "hack",
+        "altnames": [
+            "hacklang"
+        ],
+        "tags": [
+            "language",
+            "php",
+            "hhvm"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#221f20",
         "aliases": []
     },
     {
@@ -9911,6 +10045,31 @@
         "aliases": []
     },
     {
+        "name": "locust",
+        "altnames": [],
+        "tags": [
+            "testing",
+            "load-testing",
+            "performance",
+            "python"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#b8ee4b",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "lodash",
         "altnames": [],
         "tags": [
@@ -12181,6 +12340,29 @@
             ]
         },
         "color": "#6c31e3",
+        "aliases": []
+    },
+    {
+        "name": "obsstudio",
+        "altnames": [
+            "obs"
+        ],
+        "tags": [
+            "streaming",
+            "recording",
+            "video",
+            "broadcasting"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#302e31",
         "aliases": []
     },
     {
@@ -14886,6 +15068,37 @@
         },
         "color": "#6e60f9",
         "aliases": []
+    },
+    {
+        "name": "recoil",
+        "altnames": [
+            "recoiljs"
+        ],
+        "tags": [
+            "state-management",
+            "react"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#1c1e21",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "rect",
@@ -17756,6 +17969,36 @@
         "aliases": []
     },
     {
+        "name": "telegraf",
+        "altnames": [],
+        "tags": [
+            "monitoring",
+            "metrics",
+            "influxdb"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#020a47",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "teleport",
         "altnames": [],
         "tags": [
@@ -17823,6 +18066,29 @@
                 "alias": "plain-wordmark"
             }
         ]
+    },
+    {
+        "name": "temurin",
+        "altnames": [
+            "eclipse-temurin",
+            "adoptium"
+        ],
+        "tags": [
+            "java",
+            "jdk",
+            "runtime"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#fe1464",
+        "aliases": []
     },
     {
         "name": "tensorflow",
@@ -17936,6 +18202,29 @@
                 "alias": "plain-wordmark"
             }
         ]
+    },
+    {
+        "name": "testcafe",
+        "altnames": [],
+        "tags": [
+            "testing",
+            "e2e",
+            "automation"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#36b6e5",
+        "aliases": []
     },
     {
         "name": "testinglibrary",
@@ -19601,6 +19890,26 @@
         "aliases": []
     },
     {
+        "name": "vuepress",
+        "altnames": [],
+        "tags": [
+            "static-site-generator",
+            "documentation",
+            "vuejs"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#2f9869",
+        "aliases": []
+    },
+    {
         "name": "vuestorefront",
         "altnames": [],
         "tags": [
@@ -19910,6 +20219,29 @@
             ]
         },
         "color": "#f16822",
+        "aliases": []
+    },
+    {
+        "name": "webcomponents",
+        "altnames": [
+            "web components",
+            "custom elements"
+        ],
+        "tags": [
+            "web",
+            "standard",
+            "ui"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#166da5",
         "aliases": []
     },
     {
@@ -20598,6 +20930,28 @@
             ]
         },
         "color": "#ffffff",
+        "aliases": []
+    },
+    {
+        "name": "zabbix",
+        "altnames": [],
+        "tags": [
+            "monitoring",
+            "observability"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#d40000",
         "aliases": []
     },
     {
