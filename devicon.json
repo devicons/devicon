@@ -1231,6 +1231,28 @@
         ]
     },
     {
+        "name": "aurelia",
+        "altnames": [],
+        "tags": [
+            "framework",
+            "javascript"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#ed2c89",
+        "aliases": []
+    },
+    {
         "name": "awk",
         "altnames": [
             "the awk programming language"
@@ -2851,6 +2873,38 @@
             {
                 "base": "original",
                 "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "cockroachdb",
+        "altnames": [
+            "cockroach"
+        ],
+        "tags": [
+            "database",
+            "sql",
+            "distributed"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#aede54",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
             }
         ]
     },
@@ -15399,6 +15453,31 @@
         "aliases": []
     },
     {
+        "name": "riscv",
+        "altnames": [
+            "risc-v"
+        ],
+        "tags": [
+            "isa",
+            "architecture",
+            "hardware"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#283272",
+        "aliases": []
+    },
+    {
         "name": "rocksdb",
         "altnames": [],
         "tags": [
@@ -19104,6 +19183,34 @@
         },
         "color": "#452e7f",
         "aliases": []
+    },
+    {
+        "name": "unison",
+        "altnames": [
+            "unisonlang"
+        ],
+        "tags": [
+            "language",
+            "functional"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#515258",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "unity",
