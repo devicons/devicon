@@ -1231,6 +1231,28 @@
         ]
     },
     {
+        "name": "aurelia",
+        "altnames": [],
+        "tags": [
+            "framework",
+            "javascript"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#ed2c89",
+        "aliases": []
+    },
+    {
         "name": "awk",
         "altnames": [
             "the awk programming language"
@@ -2851,6 +2873,38 @@
             {
                 "base": "original",
                 "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "cockroachdb",
+        "altnames": [
+            "cockroach"
+        ],
+        "tags": [
+            "database",
+            "sql",
+            "distributed"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#aede54",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
             }
         ]
     },
@@ -7236,6 +7290,28 @@
             ]
         },
         "color": "#eb4a4b",
+        "aliases": []
+    },
+    {
+        "name": "hack",
+        "altnames": [
+            "hacklang"
+        ],
+        "tags": [
+            "language",
+            "php",
+            "hhvm"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#221f20",
         "aliases": []
     },
     {
@@ -12286,6 +12362,29 @@
             ]
         },
         "color": "#6c31e3",
+        "aliases": []
+    },
+    {
+        "name": "obsstudio",
+        "altnames": [
+            "obs"
+        ],
+        "tags": [
+            "streaming",
+            "recording",
+            "video",
+            "broadcasting"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#302e31",
         "aliases": []
     },
     {
