@@ -7841,6 +7841,29 @@
         "aliases": []
     },
     {
+        "name": "hyperf",
+        "altnames": [],
+        "tags": [
+            "php",
+            "framework"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "hyperv",
         "altnames": [
             "hyper-v"
@@ -10366,6 +10389,31 @@
                 "alias": "plain"
             }
         ]
+    },
+    {
+        "name": "mamba",
+        "altnames": [
+            "micromamba"
+        ],
+        "tags": [
+            "package-manager",
+            "conda",
+            "python"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#1c1c19",
+        "aliases": []
     },
     {
         "name": "mapbox",
