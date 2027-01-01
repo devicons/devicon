@@ -16584,11 +16584,10 @@
         "versions": {
             "svg": [
                 "original-wordmark",
-                "plain-wordmark",
                 "line-wordmark"
             ],
             "font": [
-                "plain-wordmark",
+                "original-wordmark",
                 "line-wordmark"
             ]
         },
