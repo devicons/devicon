@@ -16499,6 +16499,29 @@
         ]
     },
     {
+        "name": "snowpack",
+        "altnames": [],
+        "tags": [
+            "build",
+            "javascript"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "socketio",
         "altnames": [],
         "tags": [
