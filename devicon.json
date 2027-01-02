@@ -10876,6 +10876,31 @@
         ]
     },
     {
+        "name": "microsoftcopilot",
+        "altnames": [
+            "Microsoft Copilot",
+            "copilot",
+            "Microsoft 365 Copilot"
+        ],
+        "tags": [
+            "ai",
+            "assistant",
+            "chatbot",
+            "microsoft"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#2253ce",
+        "aliases": []
+    },
+    {
         "name": "microsoftentraid",
         "altnames": [
             "entraid",
