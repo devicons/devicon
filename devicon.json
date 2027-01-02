@@ -6302,6 +6302,37 @@
         "aliases": []
     },
     {
+        "name": "gio",
+        "altnames": [],
+        "tags": [
+            "go",
+            "framework",
+            "gui",
+            "cross-platform"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#fff",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "git",
         "altnames": [],
         "tags": [
@@ -7539,6 +7570,27 @@
                 "alias": "plain"
             }
         ]
+    },
+    {
+        "name": "hashnode",
+        "altnames": [],
+        "tags": [
+            "blogging",
+            "community",
+            "platform",
+            "writing"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#2962ff",
+        "aliases": []
     },
     {
         "name": "haskell",
@@ -14004,6 +14056,30 @@
             ]
         },
         "color": "#e6ad10",
+        "aliases": []
+    },
+    {
+        "name": "powerpages",
+        "altnames": [
+            "Power Pages",
+            "microsoftpowerpages"
+        ],
+        "tags": [
+            "microsoft",
+            "power-platform",
+            "low-code",
+            "website"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#685cd0",
         "aliases": []
     },
     {
