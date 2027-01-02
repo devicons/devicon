@@ -13909,6 +13909,30 @@
         "aliases": []
     },
     {
+        "name": "powerpages",
+        "altnames": [
+            "Power Pages",
+            "microsoftpowerpages"
+        ],
+        "tags": [
+            "microsoft",
+            "power-platform",
+            "low-code",
+            "website"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#4a43cb",
+        "aliases": []
+    },
+    {
         "name": "powershell",
         "altnames": [
             "ps"
