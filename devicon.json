@@ -219,6 +219,30 @@
         "aliases": []
     },
     {
+        "name": "airtable",
+        "altnames": [],
+        "tags": [
+            "database",
+            "spreadsheet",
+            "collaboration",
+            "saas"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#26b5f8",
+        "aliases": []
+    },
+    {
         "name": "akka",
         "altnames": [
             "akka-framework"
@@ -5326,17 +5350,24 @@
         "versions": {
             "svg": [
                 "original",
-                "original-wordmark",
-                "plain",
-                "plain-wordmark"
+                "original-wordmark"
             ],
             "font": [
-                "plain",
-                "plain-wordmark"
+                "original",
+                "original-wordmark"
             ]
         },
         "color": "#009688",
-        "aliases": []
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "fastify",
@@ -5823,6 +5854,26 @@
         "aliases": []
     },
     {
+        "name": "fork",
+        "altnames": [],
+        "tags": [
+            "git",
+            "version-control",
+            "client"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#0d9fd8",
+        "aliases": []
+    },
+    {
         "name": "fortran",
         "altnames": [],
         "tags": [
@@ -6272,6 +6323,37 @@
         },
         "color": "#716955",
         "aliases": []
+    },
+    {
+        "name": "gio",
+        "altnames": [],
+        "tags": [
+            "go",
+            "framework",
+            "gui",
+            "cross-platform"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#fff",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "git",
@@ -7513,6 +7595,27 @@
         ]
     },
     {
+        "name": "hashnode",
+        "altnames": [],
+        "tags": [
+            "blogging",
+            "community",
+            "platform",
+            "writing"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#2962ff",
+        "aliases": []
+    },
+    {
         "name": "haskell",
         "altnames": [],
         "tags": [
@@ -7862,6 +7965,29 @@
         },
         "color": "#FF4088",
         "aliases": []
+    },
+    {
+        "name": "hyperf",
+        "altnames": [],
+        "tags": [
+            "php",
+            "framework"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "hyperv",
@@ -10391,6 +10517,31 @@
         ]
     },
     {
+        "name": "mamba",
+        "altnames": [
+            "micromamba"
+        ],
+        "tags": [
+            "package-manager",
+            "conda",
+            "python"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#1c1c19",
+        "aliases": []
+    },
+    {
         "name": "mapbox",
         "altnames": [],
         "tags": [
@@ -10827,6 +10978,31 @@
         ]
     },
     {
+        "name": "microsoftcopilot",
+        "altnames": [
+            "Microsoft Copilot",
+            "copilot",
+            "Microsoft 365 Copilot"
+        ],
+        "tags": [
+            "ai",
+            "assistant",
+            "chatbot",
+            "microsoft"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#2253ce",
+        "aliases": []
+    },
+    {
         "name": "microsoftentraid",
         "altnames": [
             "entraid",
@@ -10907,6 +11083,30 @@
         },
         "color": "#ee352c",
         "aliases": []
+    },
+    {
+        "name": "midjourney",
+        "altnames": [],
+        "tags": [
+            "ai",
+            "image-generation",
+            "artificial-intelligence"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "mikrotik",
@@ -13385,6 +13585,28 @@
         "aliases": []
     },
     {
+        "name": "pi",
+        "altnames": [],
+        "tags": [
+            "ai",
+            "agent",
+            "cli",
+            "terminal",
+            "coding"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#4d9abf",
+        "aliases": []
+    },
+    {
         "name": "pixijs",
         "altnames": [],
         "tags": [
@@ -13857,6 +14079,30 @@
             ]
         },
         "color": "#e6ad10",
+        "aliases": []
+    },
+    {
+        "name": "powerpages",
+        "altnames": [
+            "Power Pages",
+            "microsoftpowerpages"
+        ],
+        "tags": [
+            "microsoft",
+            "power-platform",
+            "low-code",
+            "website"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#685cd0",
         "aliases": []
     },
     {
@@ -16470,6 +16716,29 @@
             {
                 "base": "original-wordmark",
                 "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
+        "name": "snowpack",
+        "altnames": [],
+        "tags": [
+            "build",
+            "javascript"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
             }
         ]
     },
