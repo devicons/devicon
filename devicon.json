@@ -2437,6 +2437,31 @@
         "aliases": []
     },
     {
+        "name": "chaijs",
+        "altnames": [
+            "chai"
+        ],
+        "tags": [
+            "testing",
+            "javascript",
+            "assertion"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#a30701",
+        "aliases": []
+    },
+    {
         "name": "chakraui",
         "altnames": [
             "chakra ui"
@@ -18089,7 +18114,7 @@
             }
         ]
     },
-        {
+    {
         "name": "systemd",
         "altnames": [],
         "tags": [
@@ -19939,7 +19964,7 @@
             }
         ]
     },
-        {
+    {
         "name": "verilog",
         "altnames": [
             "verilog hdl"
