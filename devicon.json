@@ -5327,17 +5327,24 @@
         "versions": {
             "svg": [
                 "original",
-                "original-wordmark",
-                "plain",
-                "plain-wordmark"
+                "original-wordmark"
             ],
             "font": [
-                "plain",
-                "plain-wordmark"
+                "original",
+                "original-wordmark"
             ]
         },
         "color": "#009688",
-        "aliases": []
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "fastify",
@@ -5821,6 +5828,26 @@
             ]
         },
         "color": "#FF5500",
+        "aliases": []
+    },
+    {
+        "name": "fork",
+        "altnames": [],
+        "tags": [
+            "git",
+            "version-control",
+            "client"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#0d9fd8",
         "aliases": []
     },
     {
@@ -10876,6 +10903,31 @@
         ]
     },
     {
+        "name": "microsoftcopilot",
+        "altnames": [
+            "Microsoft Copilot",
+            "copilot",
+            "Microsoft 365 Copilot"
+        ],
+        "tags": [
+            "ai",
+            "assistant",
+            "chatbot",
+            "microsoft"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#2253ce",
+        "aliases": []
+    },
+    {
         "name": "microsoftentraid",
         "altnames": [
             "entraid",
@@ -10956,6 +11008,30 @@
         },
         "color": "#ee352c",
         "aliases": []
+    },
+    {
+        "name": "midjourney",
+        "altnames": [],
+        "tags": [
+            "ai",
+            "image-generation",
+            "artificial-intelligence"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "mikrotik",
@@ -13434,6 +13510,28 @@
         "aliases": []
     },
     {
+        "name": "pi",
+        "altnames": [],
+        "tags": [
+            "ai",
+            "agent",
+            "cli",
+            "terminal",
+            "coding"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#4d9abf",
+        "aliases": []
+    },
+    {
         "name": "pixijs",
         "altnames": [],
         "tags": [
@@ -13929,7 +14027,7 @@
                 "plain"
             ]
         },
-        "color": "#4a43cb",
+        "color": "#685cd0",
         "aliases": []
     },
     {
