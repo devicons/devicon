@@ -6302,6 +6302,37 @@
         "aliases": []
     },
     {
+        "name": "gio",
+        "altnames": [],
+        "tags": [
+            "go",
+            "framework",
+            "gui",
+            "cross-platform"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#fff",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "git",
         "altnames": [],
         "tags": [
