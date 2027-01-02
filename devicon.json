@@ -11873,6 +11873,30 @@
         "aliases": []
     },
     {
+        "name": "ngspice",
+        "altnames": [
+            "NGSPICE"
+        ],
+        "tags": [
+            "circuit-simulator",
+            "electronics",
+            "spice",
+            "simulation",
+            "eda"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#d98a6b",
+        "aliases": []
+    },
+    {
         "name": "nhibernate",
         "altnames": [],
         "tags": [
