@@ -19061,6 +19061,29 @@
         "aliases": []
     },
     {
+        "name": "truffle",
+        "altnames": [
+            "trufflesuite"
+        ],
+        "tags": [
+            "ethereum",
+            "blockchain",
+            "framework",
+            "testing"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#5e464d",
+        "aliases": []
+    },
+    {
         "name": "turbo",
         "altnames": [],
         "tags": [
