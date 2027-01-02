@@ -5327,12 +5327,11 @@
         "versions": {
             "svg": [
                 "original",
-                "original-wordmark",
-                "plain-wordmark"
+                "original-wordmark"
             ],
             "font": [
                 "original",
-                "plain-wordmark"
+                "original-wordmark"
             ]
         },
         "color": "#009688",
@@ -5340,6 +5339,10 @@
             {
                 "base": "original",
                 "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
             }
         ]
     },
