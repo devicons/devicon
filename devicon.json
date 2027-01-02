@@ -5328,16 +5328,20 @@
             "svg": [
                 "original",
                 "original-wordmark",
-                "plain",
                 "plain-wordmark"
             ],
             "font": [
-                "plain",
+                "original",
                 "plain-wordmark"
             ]
         },
         "color": "#009688",
-        "aliases": []
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "fastify",
@@ -5821,6 +5825,26 @@
             ]
         },
         "color": "#FF5500",
+        "aliases": []
+    },
+    {
+        "name": "fork",
+        "altnames": [],
+        "tags": [
+            "git",
+            "version-control",
+            "client"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#0d9fd8",
         "aliases": []
     },
     {
@@ -13431,6 +13455,28 @@
             ]
         },
         "color": "#000000",
+        "aliases": []
+    },
+    {
+        "name": "pi",
+        "altnames": [],
+        "tags": [
+            "ai",
+            "agent",
+            "cli",
+            "terminal",
+            "coding"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#4d9abf",
         "aliases": []
     },
     {
