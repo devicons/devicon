@@ -9402,6 +9402,30 @@
         "aliases": []
     },
     {
+        "name": "kdl",
+        "altnames": [],
+        "tags": [
+            "language",
+            "data"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#b094ff",
+        "aliases": [
+            {
+                "base": "plain",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "keras",
         "altnames": [],
         "tags": [
