@@ -21100,6 +21100,28 @@
         "aliases": []
     },
     {
+        "name": "yocto",
+        "altnames": [
+            "yocto project"
+        ],
+        "tags": [
+            "linux",
+            "embedded",
+            "build-system"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#38424b",
+        "aliases": []
+    },
+    {
         "name": "youtrack",
         "altnames": [],
         "tags": [
