@@ -2264,6 +2264,30 @@
         ]
     },
     {
+        "name": "canvaslms",
+        "altnames": [
+            "canvas",
+            "canvas lms"
+        ],
+        "tags": [
+            "lms",
+            "education",
+            "learning",
+            "instructure"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#e72429",
+        "aliases": []
+    },
+    {
         "name": "capacitor",
         "altnames": [
             "capacitorjs"
