@@ -2414,6 +2414,28 @@
         "aliases": []
     },
     {
+        "name": "chaijs",
+        "altnames": [
+            "chai"
+        ],
+        "tags": [
+            "testing",
+            "javascript",
+            "assertion"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#a1070c",
+        "aliases": []
+    },
+    {
         "name": "chakraui",
         "altnames": [
             "chakra ui"
