@@ -13454,6 +13454,28 @@
         "aliases": []
     },
     {
+        "name": "pi",
+        "altnames": [],
+        "tags": [
+            "ai",
+            "agent",
+            "cli",
+            "terminal",
+            "coding"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#4d9abf",
+        "aliases": []
+    },
+    {
         "name": "pixijs",
         "altnames": [],
         "tags": [
