@@ -13434,28 +13434,6 @@
         "aliases": []
     },
     {
-        "name": "pi",
-        "altnames": [],
-        "tags": [
-            "ai",
-            "agent",
-            "cli",
-            "terminal",
-            "coding"
-        ],
-        "versions": {
-            "svg": [
-                "original",
-                "plain"
-            ],
-            "font": [
-                "plain"
-            ]
-        },
-        "color": "#4d9abf",
-        "aliases": []
-    },
-    {
         "name": "pixijs",
         "altnames": [],
         "tags": [
@@ -13510,6 +13488,31 @@
             ]
         },
         "color": "#6e6ae8",
+        "aliases": []
+    },
+    {
+        "name": "playfab",
+        "altnames": [
+            "azure playfab",
+            "microsoft playfab"
+        ],
+        "tags": [
+            "game",
+            "backend",
+            "cloud",
+            "microsoft",
+            "azure"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#f36e27",
         "aliases": []
     },
     {
