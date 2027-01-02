@@ -10978,6 +10978,30 @@
         "aliases": []
     },
     {
+        "name": "midjourney",
+        "altnames": [],
+        "tags": [
+            "ai",
+            "image-generation",
+            "artificial-intelligence"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "mikrotik",
         "altnames": [],
         "tags": [
