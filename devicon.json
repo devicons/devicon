@@ -11441,6 +11441,31 @@
         "aliases": []
     },
     {
+        "name": "moonsharp",
+        "altnames": [
+            "moon#"
+        ],
+        "tags": [
+            "lua",
+            "csharp",
+            "interpreter",
+            "scripting",
+            "unity",
+            "dotnet"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#808080",
+        "aliases": []
+    },
+    {
         "name": "motion",
         "altnames": [
             "framer-motion",
