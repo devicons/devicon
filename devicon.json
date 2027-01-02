@@ -1038,30 +1038,7 @@
             }
         ]
     },
-    {
-        "name": "appium",
-        "altnames": [],
-        "tags": [
-            "testing",
-            "automation",
-            "mobile"
-        ],
-        "versions": {
-            "svg": [
-                "original",
-                "original-wordmark",
-                "plain",
-                "plain-wordmark"
-            ],
-            "font": [
-                "plain",
-                "plain-wordmark"
-            ]
-        },
-        "color": "#ee376d",
-        "aliases": []
-    },
-    {
+        {
         "name": "apple",
         "altnames": [],
         "tags": [
@@ -11465,32 +11442,7 @@
         "color": "#F7931E",
         "aliases": []
     },
-    {
-        "name": "moonsharp",
-        "altnames": [
-            "moon#"
-        ],
-        "tags": [
-            "lua",
-            "csharp",
-            "interpreter",
-            "scripting",
-            "unity",
-            "dotnet"
-        ],
-        "versions": {
-            "svg": [
-                "original",
-                "plain"
-            ],
-            "font": [
-                "plain"
-            ]
-        },
-        "color": "#808080",
-        "aliases": []
-    },
-    {
+        {
         "name": "motion",
         "altnames": [
             "framer-motion",
