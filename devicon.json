@@ -691,6 +691,59 @@
         "aliases": []
     },
     {
+        "name": "apacheflink",
+        "altnames": [
+            "Flink"
+        ],
+        "tags": [
+            "framework",
+            "stream-processing",
+            "distributed"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#e65271",
+        "aliases": []
+    },
+    {
+        "name": "apachehive",
+        "altnames": [
+            "hive"
+        ],
+        "tags": [
+            "apache",
+            "database",
+            "datawarehouse",
+            "sql",
+            "hadoop",
+            "analytics"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#fdee21",
+        "aliases": []
+    },
+    {
         "name": "apacheignite",
         "altnames": [
             "Ignite"
@@ -721,6 +774,31 @@
         ]
     },
     {
+        "name": "apachejmeter",
+        "altnames": [
+            "jmeter"
+        ],
+        "tags": [
+            "testing",
+            "performance",
+            "load-testing"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#d22128",
+        "aliases": []
+    },
+    {
         "name": "apachekafka",
         "altnames": [],
         "tags": [
@@ -746,6 +824,33 @@
             {
                 "base": "original-wordmark",
                 "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
+        "name": "apachesolr",
+        "altnames": [],
+        "tags": [
+            "data",
+            "server",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#d9411e",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
             }
         ]
     },
@@ -819,6 +924,33 @@
             ]
         },
         "color": "#246dff",
+        "aliases": []
+    },
+    {
+        "name": "apiplatform",
+        "altnames": [
+            "api-platform"
+        ],
+        "tags": [
+            "framework",
+            "php",
+            "api",
+            "rest",
+            "graphql"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#67CECE",
         "aliases": []
     },
     {
@@ -1123,6 +1255,28 @@
         ]
     },
     {
+        "name": "aurelia",
+        "altnames": [],
+        "tags": [
+            "framework",
+            "javascript"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#ed2c89",
+        "aliases": []
+    },
+    {
         "name": "awk",
         "altnames": [
             "the awk programming language"
@@ -1273,6 +1427,32 @@
         "aliases": []
     },
     {
+        "name": "azureopenai",
+        "altnames": [
+            "azure openai",
+            "azure openai service"
+        ],
+        "tags": [
+            "azure",
+            "openai",
+            "ai",
+            "cloud",
+            "ml",
+            "llm"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#0078d4",
+        "aliases": []
+    },
+    {
         "name": "azuresqldatabase",
         "altnames": [
             "azure-sql-database"
@@ -1367,6 +1547,36 @@
         },
         "color": "#002A41",
         "aliases": []
+    },
+    {
+        "name": "backstage",
+        "altnames": [
+            "backstage.io"
+        ],
+        "tags": [
+            "platform",
+            "framework",
+            "devops",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#7df3e1",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "ballerina",
@@ -1525,6 +1735,44 @@
         "aliases": []
     },
     {
+        "name": "betterstack",
+        "altnames": [
+            "better stack"
+        ],
+        "tags": [
+            "observability",
+            "monitoring",
+            "logging",
+            "uptime",
+            "incident-management"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "bevyengine",
         "altnames": [
             "bevy engine",
@@ -1554,6 +1802,41 @@
         },
         "color": "#282828",
         "aliases": []
+    },
+    {
+        "name": "binijs",
+        "altnames": [
+            "bini",
+            "bini-js"
+        ],
+        "tags": [
+            "framework",
+            "react",
+            "vite",
+            "javascript",
+            "typescript",
+            "web",
+            "development",
+            "frontend"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain"
+            ],
+            "font": [
+                "original-wordmark",
+                "plain"
+            ]
+        },
+        "color": "#07f",
+        "aliases": [
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "biome",
@@ -1854,32 +2137,16 @@
         "versions": {
             "svg": [
                 "original",
+                "plain",
                 "line"
             ],
             "font": [
-                "original",
+                "plain",
                 "line"
             ]
         },
-        "color": "#a9bacd",
-        "aliases": [
-            {
-                "base": "original",
-                "alias": "original-wordmark"
-            },
-            {
-                "base": "original",
-                "alias": "plain"
-            },
-            {
-                "base": "original",
-                "alias": "plain-wordmark"
-            },
-            {
-                "base": "line",
-                "alias": "line-wordmark"
-            }
-        ]
+        "color": "#004482",
+        "aliases": []
     },
     {
         "name": "cachyos",
@@ -2228,6 +2495,35 @@
         ]
     },
     {
+        "name": "chocolatey",
+        "altnames": [
+            "choco"
+        ],
+        "tags": [
+            "package",
+            "manager",
+            "windows"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#80b5e3",
+        "aliases": []
+    },
+    {
         "name": "chrome",
         "altnames": [
             "googlechrome"
@@ -2248,6 +2544,60 @@
             ]
         },
         "color": "#ce4e4e",
+        "aliases": []
+    },
+    {
+        "name": "cilium",
+        "altnames": [],
+        "tags": [
+            "kubernetes",
+            "networking",
+            "security",
+            "observability",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#373737",
+        "aliases": []
+    },
+    {
+        "name": "circle",
+        "altnames": [
+            "circle-so"
+        ],
+        "tags": [
+            "community",
+            "platform"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#2e48c9",
         "aliases": []
     },
     {
@@ -2551,6 +2901,38 @@
         ]
     },
     {
+        "name": "cockroachdb",
+        "altnames": [
+            "cockroach"
+        ],
+        "tags": [
+            "database",
+            "sql",
+            "distributed"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#aede54",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "codeac",
         "altnames": [
             "codeacio"
@@ -2671,6 +3053,35 @@
         ]
     },
     {
+        "name": "codewars",
+        "altnames": [],
+        "tags": [
+            "education",
+            "coding",
+            "challenges",
+            "kata",
+            "practice"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#f05656",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "codex",
         "altnames": [
             "openaicodex"
@@ -2723,6 +3134,35 @@
                 "alias": "plain-wordmark"
             }
         ]
+    },
+    {
+        "name": "cohere",
+        "altnames": [
+            "cohereai"
+        ],
+        "tags": [
+            "ai",
+            "llm",
+            "nlp"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#355146",
+        "aliases": []
     },
     {
         "name": "composer",
@@ -2807,6 +3247,35 @@
             ]
         },
         "color": "#e03875",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "containerd",
+        "altnames": [],
+        "tags": [
+            "container",
+            "runtime",
+            "kubernetes",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#000",
         "aliases": [
             {
                 "base": "original",
@@ -3031,6 +3500,33 @@
         ]
     },
     {
+        "name": "crio",
+        "altnames": [
+            "cri-o"
+        ],
+        "tags": [
+            "container",
+            "runtime",
+            "kubernetes",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#294172",
+        "aliases": []
+    },
+    {
         "name": "crystal",
         "altnames": [
             "crystallang"
@@ -3144,6 +3640,37 @@
         "aliases": []
     },
     {
+        "name": "cubase",
+        "altnames": [
+            "Steinberg Cubase"
+        ],
+        "tags": [
+            "audio",
+            "daw",
+            "music",
+            "production",
+            "midi"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#C90526",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "cucumber",
         "altnames": [
             "cucumberjs"
@@ -3236,6 +3763,35 @@
             ]
         },
         "color": "#f7974e",
+        "aliases": []
+    },
+    {
+        "name": "dapr",
+        "altnames": [],
+        "tags": [
+            "microservices",
+            "runtime",
+            "cloud-native",
+            "cncf",
+            "distributed"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#0d2192",
         "aliases": []
     },
     {
@@ -3624,6 +4180,36 @@
         "aliases": []
     },
     {
+        "name": "developmentcontainers",
+        "altnames": [
+            "Development Containers",
+            "Dev Containers",
+            "devcontainer"
+        ],
+        "tags": [
+            "container",
+            "docker",
+            "development",
+            "specification",
+            "devops"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#0097fb",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "devicon",
         "altnames": [],
         "tags": [
@@ -3700,6 +4286,34 @@
         ]
     },
     {
+        "name": "directx",
+        "altnames": [
+            "microsoft directx"
+        ],
+        "tags": [
+            "graphics",
+            "api",
+            "game-development",
+            "microsoft",
+            "windows"
+        ],
+        "versions": {
+            "svg": [
+                "original-wordmark"
+            ],
+            "font": [
+                "original-wordmark"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "discloud",
         "altnames": [],
         "tags": [
@@ -3748,6 +4362,29 @@
             ]
         },
         "color": "#0c0c14",
+        "aliases": []
+    },
+    {
+        "name": "discordpy",
+        "altnames": [
+            "discord.py"
+        ],
+        "tags": [
+            "python",
+            "discord",
+            "api_wrapper",
+            "asyncio"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#387ab2",
         "aliases": []
     },
     {
@@ -4489,6 +5126,88 @@
         "aliases": []
     },
     {
+        "name": "espressif",
+        "altnames": [
+            "esp32",
+            "esp-idf"
+        ],
+        "tags": [
+            "iot",
+            "embedded",
+            "microcontroller"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#e8362d",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "etcd",
+        "altnames": [],
+        "tags": [
+            "database",
+            "key-value",
+            "distributed",
+            "kubernetes",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#419eda",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "excalidraw",
+        "altnames": [],
+        "tags": [
+            "diagram",
+            "whiteboard",
+            "drawing",
+            "collaboration"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#6965db",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "expo",
         "altnames": [],
         "tags": [
@@ -4563,6 +5282,38 @@
             {
                 "base": "plain",
                 "alias": "original"
+            }
+        ]
+    },
+    {
+        "name": "falco",
+        "altnames": [],
+        "tags": [
+            "security",
+            "runtime",
+            "kubernetes",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#00b4c8",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
             }
         ]
     },
@@ -4663,6 +5414,29 @@
             ]
         },
         "color": "#333333",
+        "aliases": []
+    },
+    {
+        "name": "fediverse",
+        "altnames": [
+            "ActivityPub"
+        ],
+        "tags": [
+            "social",
+            "activitypub",
+            "decentralized",
+            "protocol"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#a730b8",
         "aliases": []
     },
     {
@@ -4862,7 +5636,7 @@
                 "plain-wordmark"
             ]
         },
-        "color": "#DD732A",
+        "color": "#ff7139",
         "aliases": []
     },
     {
@@ -4885,6 +5659,39 @@
         },
         "color": "#4CA9F9",
         "aliases": []
+    },
+    {
+        "name": "fivetran",
+        "altnames": [],
+        "tags": [
+            "data",
+            "etl",
+            "elt",
+            "pipeline",
+            "orchestration",
+            "cloud"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#306BEA",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "flask",
@@ -5114,6 +5921,38 @@
         "aliases": []
     },
     {
+        "name": "freebsd",
+        "altnames": [],
+        "tags": [
+            "os",
+            "unix",
+            "server",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#ab2b28",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "fsharp",
         "altnames": [
             "f#"
@@ -5173,6 +6012,29 @@
             ]
         },
         "color": "#009f76",
+        "aliases": []
+    },
+    {
+        "name": "gate",
+        "altnames": [
+            "gate simulator",
+            "general architecture for text engineering"
+        ],
+        "tags": [
+            "nlp",
+            "text-mining",
+            "ai"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#009641",
         "aliases": []
     },
     {
@@ -5727,6 +6589,44 @@
         "aliases": []
     },
     {
+        "name": "glpi",
+        "altnames": [
+            "glpi-project"
+        ],
+        "tags": [
+            "management",
+            "infrastructure",
+            "monitoring",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#00a5f3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "original-wordmark"
+            },
+            {
+                "base": "plain",
+                "alias": "plain-wordmark"
+            },
+            {
+                "base": "line",
+                "alias": "line-wordmark"
+            }
+        ]
+    },
+    {
         "name": "gnome",
         "altnames": [
             "gnome-desktop"
@@ -5917,6 +6817,33 @@
         ]
     },
     {
+        "name": "googleanalytics",
+        "altnames": [
+            "ga",
+            "ga4"
+        ],
+        "tags": [
+            "google",
+            "analytics",
+            "telemetry",
+            "monitoring",
+            "web"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#e37400",
+        "aliases": []
+    },
+    {
         "name": "googleappscript",
         "altnames": [
             "Apps Script"
@@ -5985,6 +6912,93 @@
         },
         "color": "#ffb300",
         "aliases": []
+    },
+    {
+        "name": "googleforms",
+        "altnames": [
+            "Google Forms",
+            "Google Form",
+            "Forms"
+        ],
+        "tags": [
+            "google",
+            "forms",
+            "survey",
+            "productivity",
+            "web"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#6a64fd",
+        "aliases": []
+    },
+    {
+        "name": "goravel",
+        "altnames": [],
+        "tags": [
+            "framework",
+            "go",
+            "web",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#009fe8",
+        "aliases": []
+    },
+    {
+        "name": "gorm",
+        "altnames": [
+            "Grails GORM"
+        ],
+        "tags": [
+            "framework",
+            "groovy",
+            "jvm",
+            "database",
+            "orm"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#feb672",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "original-wordmark"
+            },
+            {
+                "base": "plain",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "gradle",
@@ -6118,6 +7132,38 @@
         "aliases": []
     },
     {
+        "name": "grav",
+        "altnames": [
+            "gravcms"
+        ],
+        "tags": [
+            "cms",
+            "php",
+            "flat-file"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "groovy",
         "altnames": [
             "groovylang",
@@ -6224,6 +7270,33 @@
         "aliases": []
     },
     {
+        "name": "gstreamer",
+        "altnames": [
+            "gst"
+        ],
+        "tags": [
+            "multimedia",
+            "streaming",
+            "audio",
+            "video",
+            "framework"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#ff3131",
+        "aliases": []
+    },
+    {
         "name": "gulp",
         "altnames": [
             "gulpjs"
@@ -6241,6 +7314,28 @@
             ]
         },
         "color": "#eb4a4b",
+        "aliases": []
+    },
+    {
+        "name": "hack",
+        "altnames": [
+            "hacklang"
+        ],
+        "tags": [
+            "language",
+            "php",
+            "hhvm"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#221f20",
         "aliases": []
     },
     {
@@ -6770,6 +7865,29 @@
         "aliases": []
     },
     {
+        "name": "hyperf",
+        "altnames": [],
+        "tags": [
+            "php",
+            "framework"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "hyperv",
         "altnames": [
             "hyper-v"
@@ -6939,6 +8057,33 @@
         },
         "color": "#330000",
         "aliases": []
+    },
+    {
+        "name": "imba",
+        "altnames": [],
+        "tags": [
+            "language",
+            "framework",
+            "javascript"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#16cec6",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "inertiajs",
@@ -7137,6 +8282,38 @@
         "aliases": []
     },
     {
+        "name": "itchio",
+        "altnames": [
+            "itch.io"
+        ],
+        "tags": [
+            "game",
+            "game-development",
+            "marketplace"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#fa5c5c",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "jaegertracing",
         "altnames": [
             "jaeger"
@@ -7262,6 +8439,26 @@
         "aliases": []
     },
     {
+        "name": "jax",
+        "altnames": [],
+        "tags": [
+            "machine-learning",
+            "python",
+            "library"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#5e97f6",
+        "aliases": []
+    },
+    {
         "name": "jeet",
         "altnames": [],
         "tags": [
@@ -7305,6 +8502,36 @@
             ]
         },
         "color": "#000000",
+        "aliases": []
+    },
+    {
+        "name": "jellyfin",
+        "altnames": [
+            "Jellyfin"
+        ],
+        "tags": [
+            "multimedia",
+            "streaming",
+            "server",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#5580d0",
         "aliases": []
     },
     {
@@ -7575,6 +8802,36 @@
         },
         "color": "#8dc63f",
         "aliases": []
+    },
+    {
+        "name": "judge0",
+        "altnames": [],
+        "tags": [
+            "tool",
+            "api",
+            "compiler"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "jule",
@@ -7973,6 +9230,31 @@
         "aliases": []
     },
     {
+        "name": "kcl",
+        "altnames": [
+            "kcl-lang"
+        ],
+        "tags": [
+            "programming",
+            "language",
+            "devops"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#64bcc1",
+        "aliases": []
+    },
+    {
         "name": "kdeneon",
         "altnames": [],
         "tags": [
@@ -7990,6 +9272,31 @@
             ]
         },
         "color": "#21769a",
+        "aliases": []
+    },
+    {
+        "name": "kdenlive",
+        "altnames": [],
+        "tags": [
+            "video",
+            "multimedia",
+            "editor",
+            "open-source",
+            "cross-platform"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#527eb2",
         "aliases": []
     },
     {
@@ -8066,6 +9373,31 @@
             ]
         },
         "color": "#F04E98",
+        "aliases": []
+    },
+    {
+        "name": "knative",
+        "altnames": [],
+        "tags": [
+            "kubernetes",
+            "serverless",
+            "eventing",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#0865ad",
         "aliases": []
     },
     {
@@ -8243,6 +9575,31 @@
         "aliases": []
     },
     {
+        "name": "kyverno",
+        "altnames": [],
+        "tags": [
+            "kubernetes",
+            "policy",
+            "security",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#3784c5",
+        "aliases": []
+    },
+    {
         "name": "labview",
         "altnames": [],
         "tags": [
@@ -8393,6 +9750,60 @@
         ]
     },
     {
+        "name": "leaflet",
+        "altnames": [
+            "leafletjs",
+            "leaflet.js"
+        ],
+        "tags": [
+            "javascript",
+            "library",
+            "map",
+            "gis"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#74b844",
+        "aliases": []
+    },
+    {
+        "name": "lean4",
+        "altnames": [
+            "lean",
+            "lean-lang"
+        ],
+        "tags": [
+            "language",
+            "functional",
+            "math"
+        ],
+        "versions": {
+            "svg": [
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain-wordmark"
+            ]
+        },
+        "color": "#070000",
+        "aliases": []
+    },
+    {
         "name": "leetcode",
         "altnames": [],
         "tags": [
@@ -8523,6 +9934,31 @@
         "aliases": []
     },
     {
+        "name": "linkerd",
+        "altnames": [],
+        "tags": [
+            "service-mesh",
+            "proxy",
+            "kubernetes",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#2beda7",
+        "aliases": []
+    },
+    {
         "name": "linux",
         "altnames": [],
         "tags": [
@@ -8592,6 +10028,41 @@
         ]
     },
     {
+        "name": "livekit",
+        "altnames": [
+            "livekit.io"
+        ],
+        "tags": [
+            "framework",
+            "sdk",
+            "audio",
+            "video",
+            "ai",
+            "networking",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "original-wordmark",
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#002cf2",
+        "aliases": [
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "livewire",
         "altnames": [
             "laravel-livewire"
@@ -8643,6 +10114,31 @@
         "aliases": []
     },
     {
+        "name": "locust",
+        "altnames": [],
+        "tags": [
+            "testing",
+            "load-testing",
+            "performance",
+            "python"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#b8ee4b",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "lodash",
         "altnames": [],
         "tags": [
@@ -8681,6 +10177,31 @@
             ]
         },
         "color": "#fec514",
+        "aliases": []
+    },
+    {
+        "name": "longhorn",
+        "altnames": [],
+        "tags": [
+            "kubernetes",
+            "storage",
+            "block-storage",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#5f224a",
         "aliases": []
     },
     {
@@ -8894,6 +10415,31 @@
         ]
     },
     {
+        "name": "mamba",
+        "altnames": [
+            "micromamba"
+        ],
+        "tags": [
+            "package-manager",
+            "conda",
+            "python"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#1c1c19",
+        "aliases": []
+    },
+    {
         "name": "mapbox",
         "altnames": [],
         "tags": [
@@ -8979,6 +10525,27 @@
                 "alias": "plain"
             }
         ]
+    },
+    {
+        "name": "mastodon",
+        "altnames": [],
+        "tags": [
+            "social"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#6364ff",
+        "aliases": []
     },
     {
         "name": "materializecss",
@@ -9229,6 +10796,27 @@
         "aliases": []
     },
     {
+        "name": "metasploit",
+        "altnames": [],
+        "tags": [
+            "security",
+            "penetration-testing"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#0f78b9",
+        "aliases": []
+    },
+    {
         "name": "meteor",
         "altnames": [
             "meteorjs"
@@ -9250,6 +10838,69 @@
             ]
         },
         "color": "#df5052",
+        "aliases": []
+    },
+    {
+        "name": "micronaut",
+        "altnames": [
+            "micronaut framework"
+        ],
+        "tags": [
+            "java",
+            "jvm",
+            "kotlin",
+            "groovy",
+            "framework",
+            "microservices"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
+        "name": "microsoftentraid",
+        "altnames": [
+            "entraid",
+            "Microsoft Entra ID",
+            "azuread",
+            "Azure Active Directory"
+        ],
+        "tags": [
+            "azure",
+            "cloud",
+            "auth",
+            "security"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#0294e4",
         "aliases": []
     },
     {
@@ -9305,6 +10956,38 @@
         },
         "color": "#ee352c",
         "aliases": []
+    },
+    {
+        "name": "mikrotik",
+        "altnames": [],
+        "tags": [
+            "networking",
+            "router",
+            "hardware"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#0e0e10",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "minitab",
@@ -9516,16 +11199,20 @@
             "svg": [
                 "original",
                 "original-wordmark",
-                "plain",
                 "plain-wordmark"
             ],
             "font": [
-                "plain",
+                "original",
                 "plain-wordmark"
             ]
         },
-        "color": "#4FAA41",
-        "aliases": []
+        "color": "#00ED64",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "mongoose",
@@ -10413,6 +12100,33 @@
         ]
     },
     {
+        "name": "nomi",
+        "altnames": [
+            "withnomi"
+        ],
+        "tags": [
+            "ai",
+            "agent",
+            "workbench",
+            "cli",
+            "desktop"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#FB9466",
+        "aliases": []
+    },
+    {
         "name": "norg",
         "altnames": [
             "neorg"
@@ -10700,6 +12414,52 @@
         "aliases": []
     },
     {
+        "name": "obsidian",
+        "altnames": [],
+        "tags": [
+            "markdown",
+            "notes",
+            "knowledge-base",
+            "documentation"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "line"
+            ],
+            "font": [
+                "plain",
+                "line"
+            ]
+        },
+        "color": "#6c31e3",
+        "aliases": []
+    },
+    {
+        "name": "obsstudio",
+        "altnames": [
+            "obs"
+        ],
+        "tags": [
+            "streaming",
+            "recording",
+            "video",
+            "broadcasting"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#302e31",
+        "aliases": []
+    },
+    {
         "name": "ocaml",
         "altnames": [],
         "tags": [
@@ -10950,6 +12710,29 @@
         "aliases": []
     },
     {
+        "name": "openshift",
+        "altnames": [],
+        "tags": [
+            "cloud",
+            "container",
+            "kubernetes"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#c22133",
+        "aliases": []
+    },
+    {
         "name": "openstack",
         "altnames": [],
         "tags": [
@@ -11129,6 +12912,36 @@
         ]
     },
     {
+        "name": "oraclecloudintegrator",
+        "altnames": [
+            "oic",
+            "oracleintegrationcloud",
+            "oracleintegration"
+        ],
+        "tags": [
+            "oracle",
+            "cloud",
+            "integration",
+            "api",
+            "enterprise"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#2D5967",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "ory",
         "altnames": [],
         "tags": [
@@ -11246,6 +13059,28 @@
         "aliases": []
     },
     {
+        "name": "paraview",
+        "altnames": [],
+        "tags": [
+            "visualization",
+            "scientific"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#1b4678",
+        "aliases": []
+    },
+    {
         "name": "passport",
         "altnames": [
             "passportjs"
@@ -11305,6 +13140,36 @@
         ]
     },
     {
+        "name": "penpot",
+        "altnames": [],
+        "tags": [
+            "design",
+            "ui",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "perl",
         "altnames": [],
         "tags": [
@@ -11322,6 +13187,42 @@
         },
         "color": "#212177",
         "aliases": []
+    },
+    {
+        "name": "pestphp",
+        "altnames": [
+            "pest"
+        ],
+        "tags": [
+            "php",
+            "framework",
+            "testing"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#f43f5e",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "pfsense",
@@ -11560,6 +13461,36 @@
         "aliases": []
     },
     {
+        "name": "plausible",
+        "altnames": [
+            "Plausible Analytics"
+        ],
+        "tags": [
+            "analytics",
+            "metrics",
+            "open-source",
+            "web"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#6e6ae8",
+        "aliases": []
+    },
+    {
         "name": "playwright",
         "altnames": [],
         "tags": [
@@ -11776,6 +13707,28 @@
             ]
         },
         "color": "#7950DD",
+        "aliases": []
+    },
+    {
+        "name": "pony",
+        "altnames": [
+            "PonyLang",
+            "ponylang"
+        ],
+        "tags": [
+            "programming",
+            "language"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#2b1100",
         "aliases": []
     },
     {
@@ -12137,6 +14090,26 @@
         ]
     },
     {
+        "name": "projectidx",
+        "altnames": [
+            "Project IDX"
+        ],
+        "tags": [
+            "ide"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#8964e8",
+        "aliases": []
+    },
+    {
         "name": "prolog",
         "altnames": [
             "swi-prolog"
@@ -12413,6 +14386,30 @@
             ]
         },
         "color": "#000000",
+        "aliases": []
+    },
+    {
+        "name": "pygame",
+        "altnames": [],
+        "tags": [
+            "python",
+            "game",
+            "gamedev",
+            "library"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#08df1c",
         "aliases": []
     },
     {
@@ -12693,6 +14690,32 @@
             ]
         },
         "color": "#00b4ff",
+        "aliases": []
+    },
+    {
+        "name": "qwen",
+        "altnames": [
+            "qwenlm",
+            "tongyi qianwen"
+        ],
+        "tags": [
+            "llm",
+            "ai",
+            "nlp"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#615ced",
         "aliases": []
     },
     {
@@ -13163,6 +15186,37 @@
         "aliases": []
     },
     {
+        "name": "recoil",
+        "altnames": [
+            "recoiljs"
+        ],
+        "tags": [
+            "state-management",
+            "react"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#1c1e21",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "rect",
         "altnames": [
             "rectlang"
@@ -13312,6 +15366,42 @@
         ]
     },
     {
+        "name": "remixide",
+        "altnames": [
+            "Remix IDE",
+            "Remix Ethereum"
+        ],
+        "tags": [
+            "ide",
+            "ethereum",
+            "solidity",
+            "blockchain",
+            "web3",
+            "smart-contracts"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#64c4ff",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "render",
         "altnames": [],
         "tags": [
@@ -13435,6 +15525,31 @@
         "aliases": []
     },
     {
+        "name": "riscv",
+        "altnames": [
+            "risc-v"
+        ],
+        "tags": [
+            "isa",
+            "architecture",
+            "hardware"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#283272",
+        "aliases": []
+    },
+    {
         "name": "rocksdb",
         "altnames": [],
         "tags": [
@@ -13514,6 +15629,35 @@
         "aliases": []
     },
     {
+        "name": "rook",
+        "altnames": [],
+        "tags": [
+            "storage",
+            "ceph",
+            "kubernetes",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#0091bd",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "ros",
         "altnames": [
             "robotoperatingsystem"
@@ -13532,6 +15676,28 @@
             ]
         },
         "color": "#21304c",
+        "aliases": []
+    },
+    {
+        "name": "rqlite",
+        "altnames": [
+            "rqlite.io"
+        ],
+        "tags": [
+            "database",
+            "sql",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#0169C9",
         "aliases": []
     },
     {
@@ -13559,6 +15725,28 @@
             ]
         },
         "color": "#6de1fa",
+        "aliases": []
+    },
+    {
+        "name": "rstan",
+        "altnames": [],
+        "tags": [
+            "r",
+            "package",
+            "mcmc",
+            "bayesian-inference",
+            "statistics"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#3e8ebc",
         "aliases": []
     },
     {
@@ -13895,6 +16083,42 @@
         ]
     },
     {
+        "name": "scrapy",
+        "altnames": [],
+        "tags": [
+            "python",
+            "framework",
+            "web",
+            "data",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#15b8a6",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "sdl",
         "altnames": [
             "simpledirectmedialayer"
@@ -14145,6 +16369,28 @@
         "aliases": []
     },
     {
+        "name": "shipwright",
+        "altnames": [
+            "shipwright-io"
+        ],
+        "tags": [
+            "container",
+            "build",
+            "devops"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#7c8fa4",
+        "aliases": []
+    },
+    {
         "name": "shopware",
         "altnames": [],
         "tags": [
@@ -14239,6 +16485,65 @@
         },
         "color": "#2D333A",
         "aliases": []
+    },
+    {
+        "name": "snowflake",
+        "altnames": [],
+        "tags": [
+            "database",
+            "warehouse",
+            "analytics",
+            "cloud",
+            "sql"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#29b5e8",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
+        "name": "snowpack",
+        "altnames": [],
+        "tags": [
+            "build",
+            "javascript"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "socketio",
@@ -14348,6 +16653,130 @@
         ]
     },
     {
+        "name": "sonarqubecloud",
+        "altnames": [
+            "SonarQube Cloud",
+            "sonarcloud"
+        ],
+        "tags": [
+            "tool",
+            "security",
+            "cloud",
+            "code-quality"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#126ed3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "sonarqubecommunitybuild",
+        "altnames": [
+            "SonarQube Community Build",
+            "SonarQube Community Edition",
+            "sonarqubecommunity"
+        ],
+        "tags": [
+            "tool",
+            "security",
+            "code-quality",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#126ed3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "sonarqubeforide",
+        "altnames": [
+            "SonarQube for IDE",
+            "sonarlint"
+        ],
+        "tags": [
+            "tool",
+            "security",
+            "ide",
+            "linter",
+            "code-quality"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#126ed3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "sonarqubeserver",
+        "altnames": [
+            "SonarQube Server"
+        ],
+        "tags": [
+            "tool",
+            "security",
+            "code-quality"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#126ed3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "sourceengine",
         "altnames": [
             "source engine"
@@ -14421,6 +16850,46 @@
         },
         "color": "#0F3A80",
         "aliases": []
+    },
+    {
+        "name": "spacy",
+        "altnames": [],
+        "tags": [
+            "nlp",
+            "python",
+            "machine-learning",
+            "library",
+            "open-source"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "line"
+            ],
+            "font": [
+                "original",
+                "line"
+            ]
+        },
+        "color": "#09a3d5",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "original-wordmark"
+            },
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original",
+                "alias": "plain-wordmark"
+            },
+            {
+                "base": "line",
+                "alias": "line-wordmark"
+            }
+        ]
     },
     {
         "name": "spicedb",
@@ -14635,6 +17104,33 @@
         "aliases": []
     },
     {
+        "name": "squid",
+        "altnames": [
+            "squid-cache",
+            "squidcache"
+        ],
+        "tags": [
+            "proxy",
+            "caching",
+            "network",
+            "http"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#69c",
+        "aliases": []
+    },
+    {
         "name": "ssh",
         "altnames": [
             "secureshell"
@@ -14799,6 +17295,62 @@
                 "alias": "plain-wordmark"
             }
         ]
+    },
+    {
+        "name": "statamic",
+        "altnames": [
+            "Statamic"
+        ],
+        "tags": [
+            "cms",
+            "php",
+            "laravel"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#d4ff4c",
+        "aliases": []
+    },
+    {
+        "name": "statuspage",
+        "altnames": [
+            "atlassian statuspage"
+        ],
+        "tags": [
+            "incident-management",
+            "communication",
+            "monitoring",
+            "atlassian",
+            "uptime"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#ffc716",
+        "aliases": []
     },
     {
         "name": "stenciljs",
@@ -15109,6 +17661,28 @@
         "aliases": []
     },
     {
+        "name": "surveymonkey",
+        "altnames": [],
+        "tags": [
+            "survey"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#008323",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "svelte",
         "altnames": [
             "sveltejs"
@@ -15131,6 +17705,37 @@
             ]
         },
         "color": "#ff3e00",
+        "aliases": []
+    },
+    {
+        "name": "svg",
+        "altnames": [
+            "Scalable Vector Graphics"
+        ],
+        "tags": [
+            "vector",
+            "graphics",
+            "markup",
+            "web",
+            "standard"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#ffb13b",
         "aliases": []
     },
     {
@@ -15313,6 +17918,36 @@
         ]
     },
     {
+        "name": "tailscale",
+        "altnames": [],
+        "tags": [
+            "vpn",
+            "networking",
+            "security"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#232222",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "tailwindcss",
         "altnames": [],
         "tags": [
@@ -15453,6 +18088,27 @@
         "aliases": []
     },
     {
+        "name": "teal",
+        "altnames": [
+            "tl"
+        ],
+        "tags": [
+            "language",
+            "lua"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#00a4af",
+        "aliases": []
+    },
+    {
         "name": "teamcity",
         "altnames": [],
         "tags": [
@@ -15475,6 +18131,36 @@
         },
         "color": "#000000",
         "aliases": []
+    },
+    {
+        "name": "telegraf",
+        "altnames": [],
+        "tags": [
+            "monitoring",
+            "metrics",
+            "influxdb"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#020a47",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "teleport",
@@ -15544,6 +18230,29 @@
                 "alias": "plain-wordmark"
             }
         ]
+    },
+    {
+        "name": "temurin",
+        "altnames": [
+            "eclipse-temurin",
+            "adoptium"
+        ],
+        "tags": [
+            "java",
+            "jdk",
+            "runtime"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#fe1464",
+        "aliases": []
     },
     {
         "name": "tensorflow",
@@ -15659,6 +18368,29 @@
         ]
     },
     {
+        "name": "testcafe",
+        "altnames": [],
+        "tags": [
+            "testing",
+            "e2e",
+            "automation"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#36b6e5",
+        "aliases": []
+    },
+    {
         "name": "testinglibrary",
         "altnames": [
             "testing-library",
@@ -15735,6 +18467,39 @@
             },
             {
                 "base": "original",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
+        "name": "thanos",
+        "altnames": [],
+        "tags": [
+            "monitoring",
+            "observability",
+            "prometheus",
+            "kubernetes",
+            "cloud-native",
+            "cncf"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#6d41ff",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
                 "alias": "plain-wordmark"
             }
         ]
@@ -16147,6 +18912,31 @@
         "aliases": []
     },
     {
+        "name": "trino",
+        "altnames": [],
+        "tags": [
+            "sql",
+            "database",
+            "analytics",
+            "query",
+            "bigdata"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#dd00a1",
+        "aliases": []
+    },
+    {
         "name": "trpc",
         "altnames": [
             "Typescript Remote Procedure Call"
@@ -16440,6 +19230,30 @@
         "aliases": []
     },
     {
+        "name": "umami",
+        "altnames": [],
+        "tags": [
+            "analytics",
+            "privacy",
+            "web"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "unifiedmodelinglanguage",
         "altnames": [
             "uml",
@@ -16464,6 +19278,34 @@
         },
         "color": "#452e7f",
         "aliases": []
+    },
+    {
+        "name": "unison",
+        "altnames": [
+            "unisonlang"
+        ],
+        "tags": [
+            "language",
+            "functional"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "original",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#515258",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "unity",
@@ -16759,6 +19601,31 @@
             ]
         },
         "color": "#ffd814",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "vector",
+        "altnames": [],
+        "tags": [
+            "observability",
+            "logs",
+            "metrics",
+            "pipeline"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#10e7ff",
         "aliases": [
             {
                 "base": "original",
@@ -17215,6 +20082,26 @@
         "aliases": []
     },
     {
+        "name": "vuepress",
+        "altnames": [],
+        "tags": [
+            "static-site-generator",
+            "documentation",
+            "vuejs"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#2f9869",
+        "aliases": []
+    },
+    {
         "name": "vuestorefront",
         "altnames": [],
         "tags": [
@@ -17328,6 +20215,57 @@
                 "alias": "plain-wordmark"
             }
         ]
+    },
+    {
+        "name": "wagtail",
+        "altnames": [],
+        "tags": [
+            "cms",
+            "python",
+            "django"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#000",
+        "aliases": []
+    },
+    {
+        "name": "wails",
+        "altnames": [
+            "wails.io"
+        ],
+        "tags": [
+            "go",
+            "golang",
+            "desktop",
+            "framework",
+            "gui",
+            "cross-platform"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#df0000",
+        "aliases": []
     },
     {
         "name": "wakatime",
@@ -17473,6 +20411,51 @@
             ]
         },
         "color": "#f16822",
+        "aliases": []
+    },
+    {
+        "name": "webcomponents",
+        "altnames": [
+            "web components",
+            "custom elements"
+        ],
+        "tags": [
+            "web",
+            "standard",
+            "ui"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#166da5",
+        "aliases": []
+    },
+    {
+        "name": "webdriverio",
+        "altnames": [
+            "wdio"
+        ],
+        "tags": [
+            "testing",
+            "automation",
+            "browser"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#ea5906",
         "aliases": []
     },
     {
@@ -17696,6 +20679,33 @@
         ]
     },
     {
+        "name": "wireshark",
+        "altnames": [],
+        "tags": [
+            "network",
+            "packet-analyzer",
+            "security"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain"
+            ],
+            "font": [
+                "original-wordmark",
+                "plain"
+            ]
+        },
+        "color": "#1269ff",
+        "aliases": [
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
         "name": "wolfram",
         "altnames": [
             "wolframlanguage"
@@ -17843,6 +20853,35 @@
             ]
         },
         "color": "#fb7a24",
+        "aliases": []
+    },
+    {
+        "name": "xarray",
+        "altnames": [
+            "Xarray"
+        ],
+        "tags": [
+            "library",
+            "python",
+            "data-science"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark",
+                "line",
+                "line-wordmark"
+            ]
+        },
+        "color": "#16afb5",
         "aliases": []
     },
     {
@@ -18086,6 +21125,28 @@
         "aliases": []
     },
     {
+        "name": "zabbix",
+        "altnames": [],
+        "tags": [
+            "monitoring",
+            "observability"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#d40000",
+        "aliases": []
+    },
+    {
         "name": "zed",
         "altnames": [],
         "tags": [
@@ -18130,6 +21191,39 @@
             ]
         },
         "color": "#68b604",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
+    },
+    {
+        "name": "zeromq",
+        "altnames": [
+            "zmq"
+        ],
+        "tags": [
+            "messaging",
+            "networking",
+            "protocol",
+            "library"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#ff0000",
         "aliases": [
             {
                 "base": "original",
