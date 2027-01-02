@@ -15578,6 +15578,33 @@
         ]
     },
     {
+        "name": "restassured",
+        "altnames": [
+            "REST Assured",
+            "rest-assured"
+        ],
+        "tags": [
+            "testing",
+            "api",
+            "rest",
+            "java"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain",
+                "original-wordmark",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#0f9b2e",
+        "aliases": []
+    },
+    {
         "name": "rexx",
         "altnames": [],
         "tags": [
