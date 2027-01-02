@@ -12049,6 +12049,29 @@
         "aliases": []
     },
     {
+        "name": "nmap",
+        "altnames": [
+            "network mapper"
+        ],
+        "tags": [
+            "network",
+            "security",
+            "scanner",
+            "tool"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#6fa8c8",
+        "aliases": []
+    },
+    {
         "name": "nodejs",
         "altnames": [],
         "tags": [
