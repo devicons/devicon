@@ -1062,6 +1062,30 @@
         ]
     },
     {
+        "name": "appleshortcuts",
+        "altnames": [
+            "iOS Shortcuts",
+            "Shortcuts"
+        ],
+        "tags": [
+            "apple",
+            "ios",
+            "automation",
+            "workflow"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#e05a7a",
+        "aliases": []
+    },
+    {
         "name": "appwrite",
         "altnames": [],
         "tags": [
