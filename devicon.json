@@ -7939,6 +7939,31 @@
         "aliases": []
     },
     {
+        "name": "ibmdb2",
+        "altnames": [
+            "db2",
+            "IBM Db2",
+            "IBM DB2"
+        ],
+        "tags": [
+            "database",
+            "sql",
+            "ibm",
+            "db"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#0f62fe",
+        "aliases": []
+    },
+    {
         "name": "icinga",
         "altnames": [],
         "tags": [
