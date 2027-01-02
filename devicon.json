@@ -9094,6 +9094,29 @@
         ]
     },
     {
+        "name": "kaboomjs",
+        "altnames": [
+            "kaboom",
+            "kaboom.js"
+        ],
+        "tags": [
+            "game",
+            "javascript",
+            "library"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#cc425e",
+        "aliases": []
+    },
+    {
         "name": "kaggle",
         "altnames": [],
         "tags": [
