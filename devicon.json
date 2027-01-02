@@ -1039,6 +1039,30 @@
         ]
     },
     {
+        "name": "appdynamics",
+        "altnames": [],
+        "tags": [
+            "monitoring",
+            "observability",
+            "apm"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "apple",
         "altnames": [],
         "tags": [
