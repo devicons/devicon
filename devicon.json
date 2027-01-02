@@ -5980,6 +5980,27 @@
         ]
     },
     {
+        "name": "freshworks",
+        "altnames": [],
+        "tags": [
+            "crm",
+            "saas",
+            "customer-support",
+            "freshdesk"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#ff574a",
+        "aliases": []
+    },
+    {
         "name": "fsharp",
         "altnames": [
             "f#"
