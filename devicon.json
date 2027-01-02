@@ -1039,6 +1039,29 @@
         ]
     },
     {
+        "name": "appium",
+        "altnames": [],
+        "tags": [
+            "testing",
+            "automation",
+            "mobile"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#ee376d",
+        "aliases": []
+    },
+    {
         "name": "apple",
         "altnames": [],
         "tags": [
@@ -5327,17 +5350,24 @@
         "versions": {
             "svg": [
                 "original",
-                "original-wordmark",
-                "plain",
-                "plain-wordmark"
+                "original-wordmark"
             ],
             "font": [
-                "plain",
-                "plain-wordmark"
+                "original",
+                "original-wordmark"
             ]
         },
         "color": "#009688",
-        "aliases": []
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "fastify",
@@ -6293,6 +6323,37 @@
         },
         "color": "#716955",
         "aliases": []
+    },
+    {
+        "name": "gio",
+        "altnames": [],
+        "tags": [
+            "go",
+            "framework",
+            "gui",
+            "cross-platform"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark"
+            ],
+            "font": [
+                "original",
+                "original-wordmark"
+            ]
+        },
+        "color": "#fff",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            },
+            {
+                "base": "original-wordmark",
+                "alias": "plain-wordmark"
+            }
+        ]
     },
     {
         "name": "git",
@@ -7532,6 +7593,27 @@
                 "alias": "plain"
             }
         ]
+    },
+    {
+        "name": "hashnode",
+        "altnames": [],
+        "tags": [
+            "blogging",
+            "community",
+            "platform",
+            "writing"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#2962ff",
+        "aliases": []
     },
     {
         "name": "haskell",
@@ -10896,6 +10978,31 @@
         ]
     },
     {
+        "name": "microsoftcopilot",
+        "altnames": [
+            "Microsoft Copilot",
+            "copilot",
+            "Microsoft 365 Copilot"
+        ],
+        "tags": [
+            "ai",
+            "assistant",
+            "chatbot",
+            "microsoft"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#2253ce",
+        "aliases": []
+    },
+    {
         "name": "microsoftentraid",
         "altnames": [
             "entraid",
@@ -10976,6 +11083,30 @@
         },
         "color": "#ee352c",
         "aliases": []
+    },
+    {
+        "name": "midjourney",
+        "altnames": [],
+        "tags": [
+            "ai",
+            "image-generation",
+            "artificial-intelligence"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#000",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     },
     {
         "name": "mikrotik",
@@ -13973,6 +14104,30 @@
             ]
         },
         "color": "#e6ad10",
+        "aliases": []
+    },
+    {
+        "name": "powerpages",
+        "altnames": [
+            "Power Pages",
+            "microsoftpowerpages"
+        ],
+        "tags": [
+            "microsoft",
+            "power-platform",
+            "low-code",
+            "website"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#685cd0",
         "aliases": []
     },
     {
