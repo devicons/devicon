@@ -1039,6 +1039,29 @@
         ]
     },
     {
+        "name": "appium",
+        "altnames": [],
+        "tags": [
+            "testing",
+            "automation",
+            "mobile"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "original-wordmark",
+                "plain",
+                "plain-wordmark"
+            ],
+            "font": [
+                "plain",
+                "plain-wordmark"
+            ]
+        },
+        "color": "#ee376d",
+        "aliases": []
+    },
+    {
         "name": "apple",
         "altnames": [],
         "tags": [
