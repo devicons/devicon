@@ -15832,6 +15832,34 @@
         ]
     },
     {
+        "name": "root",
+        "altnames": [
+            "rootcern",
+            "root-project"
+        ],
+        "tags": [
+            "physics",
+            "framework",
+            "data-analysis",
+            "cern"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "original"
+            ]
+        },
+        "color": "#1ed3e4",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
         "name": "ros",
         "altnames": [
             "robotoperatingsystem"
