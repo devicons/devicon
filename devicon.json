@@ -13641,6 +13641,31 @@
         "aliases": []
     },
     {
+        "name": "playfab",
+        "altnames": [
+            "azure playfab",
+            "microsoft playfab"
+        ],
+        "tags": [
+            "game",
+            "backend",
+            "cloud",
+            "microsoft",
+            "azure"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#ff6d21",
+        "aliases": []
+    },
+    {
         "name": "playwright",
         "altnames": [],
         "tags": [
